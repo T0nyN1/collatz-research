@@ -1,0 +1,8 @@
+# estimate before start (17:28Z): 10-20 min; CycleSpan replay took 597 s and T289All adds 440 Coverage modules plus a few Mathlib modules; under the 30-min cap
+# replay start 2026-12-28T17:28:15Z
+# command: (cd <project>/Publication_Review/11_cycle_lean/minimal_cycle_span && nice -n 19 <elan>/toolchains/leanprover--lean4---v4.36.0/bin/leanchecker --fresh T289All)
+# LEAN_PATH=<project>/Publication_Review/11_cycle_lean/work/build_audit/lib:<project>/Publication_Review/11_cycle_lean/work/build/lib:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/mathlib/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/batteries/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/Qq/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/aesop/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/proofwidgets/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/importGraph/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/LeanSearchClient/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/plausible/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/Cli/.lake/build/lib/lean:<elan>/toolchains/leanprover--lean4---v4.36.0/lib/lean
+real 689.64
+user 665.99
+sys 14.78
+# replay end 2026-12-28T17:39:44Z rc=0

@@ -1,0 +1,6 @@
+pruned constants: 1386; also in original: 1386; only in pruned: 0
+type hash differs: 0; same type, value hash differs: 3; module differs: 0
+VALUE_DIFF Coverage.Shade.ap_base_of Coverage.ApBase thm
+VALUE_DIFF Coverage.Shade.ap_raise_of Coverage.ApRaise thm
+VALUE_DIFF Coverage.Shade.ap_spin_of Coverage.ApSpin thm
+original constants in shared modules but missing in pruned: 0

@@ -1,0 +1,19 @@
+IDENTICAL	193
+IMPORT_ONLY	15
+NEW	0
+OTHER	0
+  IMPORT_ONLY	Coverage/AffineLower.lean
+  IMPORT_ONLY	Coverage/AffineTotal.lean
+  IMPORT_ONLY	Coverage/ApClock.lean
+  IMPORT_ONLY	Coverage/ClockFlip.lean
+  IMPORT_ONLY	Coverage/ClockPush.lean
+  IMPORT_ONLY	Coverage/ClockRootScale.lean
+  IMPORT_ONLY	Coverage/ClockSafe.lean
+  IMPORT_ONLY	Coverage/ClockSum.lean
+  IMPORT_ONLY	Coverage/ClockTariff.lean
+  IMPORT_ONLY	Coverage/HarmCount.lean
+  IMPORT_ONLY	Coverage/SpanHarm.lean
+  IMPORT_ONLY	Coverage/SpanRoot.lean
+  IMPORT_ONLY	Coverage/SpanSparse.lean
+  IMPORT_ONLY	Coverage/StopSeed.lean
+  IMPORT_ONLY	Coverage/Transfer.lean

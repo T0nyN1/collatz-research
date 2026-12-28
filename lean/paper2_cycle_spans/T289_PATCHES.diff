@@ -1,0 +1,240 @@
+--- a/Coverage/AffineSlope.lean
++++ b/Coverage/AffineSlope.lean
+@@ -1,2 +1,11 @@
+-import Coverage.AffineFare
++import Coverage.LogForm
++import Coverage.Slope
++import Mathlib.Algebra.Order.Archimedean.Basic
++import Mathlib.Algebra.Order.Chebyshev
++import Mathlib.Analysis.Normed.Group.InfiniteSum
++import Mathlib.Analysis.SpecialFunctions.Pow.Real
++import Mathlib.Data.Nat.Log
++import Mathlib.RingTheory.ZMod.UnitsCyclic
++import Mathlib.Topology.Algebra.InfiniteSum.Real
++-- T289 (audit copy): import block pruned; removed: Coverage.AffineFare
+ namespace Coverage.Shade
+--- a/Coverage/After.lean
++++ b/Coverage/After.lean
+@@ -1,2 +1,13 @@
+-import Coverage.MarkBudget
++import Collatz.Basic.Defs
++import Coverage.MarkEscape
++import Coverage.RayRoot
++import Coverage.Relative
++import Coverage.Shift
++import FirstMerge.Branch
++import FirstMerge.Loop
++import FirstMerge.Score
++import InverseBudget
++import InverseOpt
++import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
++-- T289 (audit copy): import block pruned; removed: Coverage.MarkBudget
+ namespace Coverage.Mark
+--- a/Coverage/ArcBrackets.lean
++++ b/Coverage/ArcBrackets.lean
+@@ -2,2 +2,4 @@
+ import Coverage.StrictGain
++import Coverage.MarkFare
++-- T289 (audit copy): import block pruned; removed: 
+ namespace Coverage.Direct
+--- a/Coverage/ArcLog.lean
++++ b/Coverage/ArcLog.lean
+@@ -2,2 +2,4 @@
+ import Coverage.LogForm
++import Coverage.MarkFare
++-- T289 (audit copy): import block pruned; removed: 
+ namespace Coverage.Direct
+--- a/Coverage/ElevenCap.lean
++++ b/Coverage/ElevenCap.lean
+@@ -1,3 +1,12 @@
+ import Coverage.TrioRingExit
+-import Coverage.LiftUniform
++import Mathlib.Algebra.Order.Archimedean.Basic
++import Mathlib.Algebra.Order.Chebyshev
++import Mathlib.Analysis.Normed.Group.InfiniteSum
++import Mathlib.Analysis.SpecialFunctions.Pow.Real
++import Mathlib.Data.EReal.Basic
++import Mathlib.Data.Nat.Log
++import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
++import Mathlib.RingTheory.ZMod.UnitsCyclic
++import Mathlib.Topology.Algebra.InfiniteSum.Real
++-- T289 (audit copy): import block pruned; removed: Coverage.LiftUniform
+ namespace Coverage.Direct
+--- a/Coverage/Fiber.lean
++++ b/Coverage/Fiber.lean
+@@ -3,2 +3,4 @@
+ import Coverage.Drift
++import Coverage.Law
++-- T289 (audit copy): import block pruned; removed: 
+ namespace Coverage
+--- a/Coverage/Forward.lean
++++ b/Coverage/Forward.lean
+@@ -1,2 +1,6 @@
+-import Coverage.Lift
++import Collatz.Basic.Defs
++import Coverage.Cylinder
++import Coverage.Words
++import InverseBudget
++-- T289 (audit copy): import block pruned; removed: Coverage.Lift
+ 
+--- a/Coverage/FourthRank.lean
++++ b/Coverage/FourthRank.lean
+@@ -2,2 +2,4 @@
+ import Coverage.SidAll
++import Coverage.TrioData
++-- T289 (audit copy): import block pruned; removed: 
+ namespace Coverage.CoprimeAttack.Fourth
+--- a/Coverage/Layer.lean
++++ b/Coverage/Layer.lean
+@@ -1,2 +1,9 @@
+-import Coverage.Return
++import Collatz.Basic.Defs
++import Coverage.Fiber
++import Coverage.Forward
++import Coverage.Gate
++import Coverage.Point
++import Coverage.Shift
++import InverseBudget
++-- T289 (audit copy): import block pruned; removed: Coverage.Return
+ namespace Coverage
+--- a/Coverage/MarkEscape.lean
++++ b/Coverage/MarkEscape.lean
+@@ -2,2 +2,4 @@
+ import Coverage.RayRoot
++import Coverage.MarkJoin
++-- T289 (audit copy): import block pruned; removed: 
+ namespace Coverage.Mark
+--- a/Coverage/MarkFare.lean
++++ b/Coverage/MarkFare.lean
+@@ -1,2 +1,14 @@
+-import Coverage.MarkTop
++import Collatz.Basic.Defs
++import Coverage.LogForm
++import Coverage.LowCheck
++import Coverage.MarkScale
++import Coverage.MarkStart
++import Coverage.MarkStep
++import Coverage.Shift
++import Coverage.Slack
++import FirstMerge.Score
++import InverseBarrier
++import InverseBudget
++import InverseOpt
++-- T289 (audit copy): import block pruned; removed: Coverage.MarkTop
+ namespace Coverage.Mark
+--- a/Coverage/MarkScale.lean
++++ b/Coverage/MarkScale.lean
+@@ -1,3 +1,5 @@
+-import Coverage.MarkCost
+ import Coverage.Slack
++import Coverage.MarkStart
++import Coverage.MarkStep
++-- T289 (audit copy): import block pruned; removed: Coverage.MarkCost
+ namespace Coverage.Mark
+--- a/Coverage/MarkStart.lean
++++ b/Coverage/MarkStart.lean
+@@ -1,2 +1,4 @@
+ import Coverage.MarkStep
++import Coverage.OriginalClock
++-- T289 (audit copy): import block pruned; removed: 
+ namespace Coverage.Mark
+--- a/Coverage/Relative.lean
++++ b/Coverage/Relative.lean
+@@ -1,2 +1,9 @@
+-import Coverage.OptimalK
++import Collatz.Basic.Defs
++import Coverage.Shift
++import Coverage.Words
++import FirstMerge.Branch
++import InverseBudget
++import InverseOpt
++import Mathlib.Analysis.SpecialFunctions.Log.Basic
++-- T289 (audit copy): import block pruned; removed: Coverage.OptimalK
+ namespace Coverage.Ray
+--- a/Coverage/ScoreBound.lean
++++ b/Coverage/ScoreBound.lean
+@@ -1,2 +1,10 @@
+ import Coverage.Relative
++import Coverage.Charge
++import Coverage.DropTable
++import Coverage.Layer
++import Coverage.LowCheck
++import Coverage.Trim
++import Coverage.ZeroDefect
++import FirstMerge.Goal
++-- T289 (audit copy): import block pruned; removed: 
+ namespace Coverage.Ray
+--- a/Coverage/SidColumn.lean
++++ b/Coverage/SidColumn.lean
+@@ -1,2 +1,6 @@
+ import Coverage.SidAll
++import Coverage.ArcCorner
++import Coverage.ArcError
++import Coverage.ArcPairs
++-- T289 (audit copy): import block pruned; removed: 
+ namespace Coverage.Direct
+--- a/Coverage/Transfer.lean
++++ b/Coverage/Transfer.lean
+@@ -1,2 +1,4 @@
+ import Coverage.Charge
++import Coverage.ReadSum
++-- T289 (audit copy): import block pruned; removed: 
+ namespace Coverage.Pay
+--- a/Coverage/TrioFlowAdjGain.lean
++++ b/Coverage/TrioFlowAdjGain.lean
+@@ -1,2 +1,10 @@
+-import Coverage.TrioFlowBound
++import Coverage.FirstFork
++import Coverage.Limit
++import Coverage.Protect
++import Coverage.StrictGain
++import Coverage.TrioFlowSum
++import InverseBudget
++import InverseOpt
++import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
++-- T289 (audit copy): import block pruned; removed: Coverage.TrioFlowBound
+ 
+--- a/Coverage/TrioFlowDelay.lean
++++ b/Coverage/TrioFlowDelay.lean
+@@ -1,2 +1,11 @@
+-import Coverage.TrioFlowBound
++import Collatz.Basic.Defs
++import Coverage.FirstFork
++import Coverage.TrioFlowRoot
++import Coverage.TrioFlowSum
++import Coverage.TrioRollSeed
++import Coverage.TrioStackGate
++import FirstMerge.Branch
++import InverseOpt
++import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
++-- T289 (audit copy): import block pruned; removed: Coverage.TrioFlowBound
+ 
+--- a/Coverage/TrioStackRows.lean
++++ b/Coverage/TrioStackRows.lean
+@@ -1,2 +1,10 @@
+-import Coverage.TrioStackWidth
++import Coverage.TrioRollFloor
++import Coverage.TrioRollSeed
++import Coverage.TrioRollTower
++import Coverage.TrioStackCap
++import Coverage.TrioStackPair
++import Coverage.TrioStackRow
++import InverseBarrier
++import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
++-- T289 (audit copy): import block pruned; removed: Coverage.TrioStackWidth
+ 
+--- a/FirstMerge/Branch.lean
++++ b/FirstMerge/Branch.lean
+@@ -1,2 +1,4 @@
+-import Drift
++import Collatz.Basic.Defs
++import InverseOpt
++-- T289 (audit copy): import block pruned; removed: Drift
+ set_option autoImplicit false
+--- a/FirstMerge/Score.lean
++++ b/FirstMerge/Score.lean
+@@ -1,2 +1,4 @@
+ import FirstMerge.Count
++import Comparator
++-- T289 (audit copy): import block pruned; removed: 
+ set_option autoImplicit false

@@ -1,0 +1,76 @@
+theorem Coverage.Direct.arc_remove :
+  forall {x p : Nat},
+  LT.lt (OfNat.ofNat 0) x → LT.lt (OfNat.ofNat 0) p → Eq (InverseOpt.F p x) x → (forall (t : Nat),
+    LT.lt (OfNat.ofNat 0) t → LT.lt t p → Ne (InverseOpt.F t x) x) →
+  Not (Coverage.Direct.ArcWidePair x p (InverseBudget.odds p x) (OfNat.ofNat 16)) → Exists
+    (fun (j : Nat) => Eq (InverseOpt.F j x) (OfNat.ofNat 1)) :=
+  _
+
+theorem Coverage.Direct.sid_remove :
+  forall {x p : Nat},
+  LT.lt (OfNat.ofNat 0) x → LT.lt (OfNat.ofNat 0) p → Eq (InverseOpt.F p x) x → (forall (t : Nat),
+    LT.lt (OfNat.ofNat 0) t → LT.lt t p → Ne (InverseOpt.F t x) x) →
+  Coverage.Direct.SidNarrow x p (InverseBudget.odds p x) → LE.le (InverseBudget.odds p x)
+      (HPow.hPow (OfNat.ofNat 10) (OfNat.ofNat 27)) →
+  Exists (fun (j : Nat) => Eq (InverseOpt.F j x) (OfNat.ofNat 1)) :=
+  _
+
+theorem Coverage.Direct.vale_separation :
+  forall {p q : Nat},
+  LT.lt (HMul.hMul (OfNat.ofNat 3) q) (HMul.hMul (OfNat.ofNat 2) p) → LT.lt p (HMul.hMul (OfNat.ofNat 2) q) → LE.le
+      (OfNat.ofNat 0) (Coverage.Sep.delta p q) →
+  LT.lt (HPow.hPow (OfNat.ofNat 10) (OfNat.ofNat 27)) q → LT.lt (OfNat.ofNat 320)
+    (HMul.hMul (HPow.hPow (Nat.cast q) (OfNat.ofNat 5)) (Coverage.Sep.delta p q)) :=
+  _
+
+theorem Coverage.Direct.cross_remove :
+  forall {x p : Nat},
+  LT.lt (OfNat.ofNat 0) x → LT.lt (OfNat.ofNat 0) p → Eq (InverseOpt.F p x) x → (forall (t : Nat),
+    LT.lt (OfNat.ofNat 0) t → LT.lt t p → Ne (InverseOpt.F t x) x) →
+  LT.lt (OfNat.ofNat 1) (Nat.gcd (InverseBudget.odds p x) p) → Not
+      (Coverage.Direct.CrossPair x p (InverseBudget.odds p x)) →
+  Exists (fun (j : Nat) => Eq (InverseOpt.F j x) (OfNat.ofNat 1)) :=
+  _
+
+theorem Coverage.Direct.cross_strict :
+  forall {x p : Nat},
+  LT.lt (OfNat.ofNat 0) x → LT.lt (OfNat.ofNat 0) p → Eq (InverseOpt.F p x) x → (forall (t : Nat),
+    LT.lt (OfNat.ofNat 0) t → LT.lt t p → Ne (InverseOpt.F t x) x) →
+  LE.le (OfNat.ofNat 3) (Nat.gcd (InverseBudget.odds p x) p) → Coverage.Direct.CrossNarrow x p
+      (InverseBudget.odds p x) →
+  Exists (fun (j : Nat) => Eq (InverseOpt.F j x) (OfNat.ofNat 1)) :=
+  _
+
+theorem Coverage.Direct.fork_drop :
+  forall {x R j u : Nat},
+  LT.lt (OfNat.ofNat 1) x → Eq x (HMul.hMul (HPow.hPow (OfNat.ofNat 3) R) u) → Dvd.dvd (HPow.hPow (OfNat.ofNat 3) j)
+      (HAdd.hAdd (HMul.hMul (HPow.hPow (OfNat.ofNat 4) R) u) (OfNat.ofNat 1)) →
+  LT.lt (HMul.hMul (HPow.hPow (OfNat.ofNat 2) (HAdd.hAdd j (OfNat.ofNat 1))) (HPow.hPow (OfNat.ofNat 4) R))
+      (HPow.hPow (OfNat.ofNat 3) (HAdd.hAdd R j)) →
+  Exists
+    (fun (a : Nat) =>
+    Exists
+      (fun (t : Nat) =>
+      Exists
+        (fun (s : Nat) =>
+        And (LT.lt (OfNat.ofNat 0) a)
+          (And (LT.lt a x)
+            (And (LE.le (HPow.hPow (OfNat.ofNat 2) t) (HMul.hMul (OfNat.ofNat 4) (HAdd.hAdd x (OfNat.ofNat 1))))
+              (And (LE.le s (HAdd.hAdd (HAdd.hAdd (HAdd.hAdd t j) (HMul.hMul (OfNat.ofNat 2) R)) (OfNat.ofNat 1)))
+                (Eq (InverseOpt.F s a) (InverseOpt.F t x)))))))) :=
+  _
+
+theorem Coverage.Direct.least_fork :
+  forall {x R j u : Nat},
+  InverseBarrier.LeastBad x → Eq x (HMul.hMul (HPow.hPow (OfNat.ofNat 3) R) u) → Dvd.dvd
+      (HPow.hPow (OfNat.ofNat 3) j) (HAdd.hAdd (HMul.hMul (HPow.hPow (OfNat.ofNat 4) R) u) (OfNat.ofNat 1)) →
+  LE.le (HPow.hPow (OfNat.ofNat 3) (HAdd.hAdd R j))
+    (HMul.hMul (HPow.hPow (OfNat.ofNat 2) (HAdd.hAdd j (OfNat.ofNat 1))) (HPow.hPow (OfNat.ofNat 4) R)) :=
+  _
+
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+

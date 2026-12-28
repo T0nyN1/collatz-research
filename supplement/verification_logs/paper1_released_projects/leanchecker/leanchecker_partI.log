@@ -1,0 +1,7 @@
+# replay start 2026-12-28T19:56:27Z
+# command: (cd <RELEASE>/paper1_adjacent_orbits_public && nice -n 19 <LEAN_TOOLCHAIN>/bin/leanchecker --fresh T307PartI)
+# LEAN_PATH=<SCRATCH>/build_I/lib:<MATHLIB_PACKAGES>/mathlib/.lake/build/lib/lean:<MATHLIB_PACKAGES>/batteries/.lake/build/lib/lean:<MATHLIB_PACKAGES>/Qq/.lake/build/lib/lean:<MATHLIB_PACKAGES>/aesop/.lake/build/lib/lean:<MATHLIB_PACKAGES>/proofwidgets/.lake/build/lib/lean:<MATHLIB_PACKAGES>/importGraph/.lake/build/lib/lean:<MATHLIB_PACKAGES>/LeanSearchClient/.lake/build/lib/lean:<MATHLIB_PACKAGES>/plausible/.lake/build/lib/lean:<MATHLIB_PACKAGES>/Cli/.lake/build/lib/lean:<LEAN_TOOLCHAIN>/lib/lean
+real 390.40
+user 372.89
+sys 9.59
+# replay end 2026-12-28T20:02:58Z rc=0

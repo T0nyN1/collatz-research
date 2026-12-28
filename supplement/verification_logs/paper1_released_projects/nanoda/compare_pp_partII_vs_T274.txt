@@ -1,0 +1,11 @@
+public blocks 13; shared with internal file 10; differing 0
+SAME Classical.choice.{u}
+SAME Coverage.Shade.affine_wide
+SAME Coverage.Shade.ahead_lower
+SAME Coverage.Shade.span_count
+SAME Coverage.Shade.span_harm
+SAME Coverage.Shade.span_lower
+SAME Coverage.Shade.span_necessary
+SAME Coverage.Shade.span_sparse
+SAME Quot.sound.{u}
+SAME propext

@@ -1,0 +1,12 @@
+# build start 2026-12-28T20:11:52Z closure=<SCRATCH>/closure_Paper1B.tsv max=1700
+# LEAN_PATH=<SCRATCH>/build_II_v2/lib:<MATHLIB_PACKAGES>/mathlib/.lake/build/lib/lean:<MATHLIB_PACKAGES>/batteries/.lake/build/lib/lean:<MATHLIB_PACKAGES>/Qq/.lake/build/lib/lean:<MATHLIB_PACKAGES>/aesop/.lake/build/lib/lean:<MATHLIB_PACKAGES>/proofwidgets/.lake/build/lib/lean:<MATHLIB_PACKAGES>/importGraph/.lake/build/lib/lean:<MATHLIB_PACKAGES>/LeanSearchClient/.lake/build/lib/lean:<MATHLIB_PACKAGES>/plausible/.lake/build/lib/lean:<MATHLIB_PACKAGES>/Cli/.lake/build/lib/lean
+OK	Coverage.Transfer	2.8	warnings=0	sorry=0
+OK	Coverage.ClockSafe	2.7	warnings=0	sorry=0
+OK	Coverage.ClockTariff	2.7	warnings=0	sorry=0
+OK	Coverage.AffineTotal	2.7	warnings=0	sorry=0
+OK	Coverage.ClockPush	2.9	warnings=0	sorry=0
+OK	Coverage.ClockSum	2.6	warnings=0	sorry=0
+OK	Coverage.StopSeed	2.8	warnings=0	sorry=0
+OK	Coverage.SpanSparse	2.7	warnings=0	sorry=0
+OK	Coverage.SpanHarm	2.8	warnings=0	sorry=0
+# build complete 2026-12-28T20:12:18Z: 9 modules compiled this run

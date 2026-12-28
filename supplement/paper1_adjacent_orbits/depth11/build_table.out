@@ -1,0 +1,13 @@
+python 3.11.4  numpy 2.2.3
+k = 11, M = 3^k = 177147, check range 0 <= y < 3^(k+1) = 531441
+s0 = 21/25, D = 1000000, A = 558643, B = 1405777
+  A/D = 0.558643000 vs 2^(-s0) = 0.558643569;  B/D = 1.405777000 vs (3/2)^s0 = 1.405777725
+power iteration: 750 steps, CW bounds [1.0004847519375, 1.0004847519375], gap 1.1e-15
+  float exponent s0 + log2(rho) = 0.84069918
+  smallest/largest live entry (float) = 5.735912e-03
+rounded table: max entry 4294967295 (= 2^32 - 1), min live entry 24635553
+exact min over 0 <= y < 3^(k+1) of rhs/(D w_y) at y = 57670: 1.000484725123
+largest admissible R (denominator D) = 1000484, i.e. rho >= 1.000484
+  float exponent from R: s0 + log2(R/D) = 0.84069810
+wrote weight_table_mod177147.txt  sha256 bc36367e33047a10f9c32bdc3de4d1df1c4753ecbdc2f5ef55eebcedccf3ca7e
+elapsed 1.4 s

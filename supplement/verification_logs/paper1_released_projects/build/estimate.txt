@@ -1,0 +1,1 @@
+estimate: Part I 123 modules, T274 per-module times sum 391 s (+wrappers); Part II 208 modules, sum ~719 s; each one batch <1700 s

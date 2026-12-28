@@ -1,0 +1,47 @@
+# Minimal standalone Lean project for the public record: cycle-span exclusions, first-branch
+# sieve, and all declarations newly closed by the audits cited in report.md sections 7-17.
+# Extracted by the T289 audit on 2026-12-28 from snapshot snapshot_direct_20261228T1539Z.
+# Every source file is byte-identical to the snapshot (or to the upstream base library), except
+# that the `import` block of 22 files was pruned (T289_PATCHES.diff); no declaration was changed.
+# No file of the Mazur port and no Coverage.BackDense / Coverage.EndPin (BackDensity) is included.
+# Only external dependency: Mathlib v4.36.0 (commit fc4f59e577feb1a4956671bc04ac18aaaf8cd842).
+name = "PublicRecord"
+version = "0.1.0"
+defaultTargets = ["PublicRecord"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+# --- base definitions (from the project's shared library) ---
+[[lean_lib]]
+name = "Collatz"
+leanOptions = { pp.unicode.fun = true, relaxedAutoImplicit = false, autoImplicit = false, maxSynthPendingDepth = 3 }
+
+[[lean_lib]]
+name = "InverseBudget"
+
+[[lean_lib]]
+name = "InverseBarrier"
+
+[[lean_lib]]
+name = "InverseOpt"
+
+[[lean_lib]]
+name = "Comparator"
+
+[[lean_lib]]
+name = "FirstMerge"
+
+# --- the research library (only the modules the targets need at declaration level) ---
+[[lean_lib]]
+name = "Coverage"
+leanOptions = { autoImplicit = false }
+
+# --- targets (one wrapper per part; each prints `#print axioms` for its declarations) ---
+# PublicRecord.Cycles, PublicRecord.Fork, PublicRecord.S07 ... PublicRecord.S17
+[[lean_lib]]
+name = "PublicRecord"
+leanOptions = { autoImplicit = false }

@@ -1,0 +1,2 @@
+pattern	file	line	where	text
+external_cited	paper1_adjacent_orbits_public/Paper1/Conditional.lean	51	comment	their import closure contains the formalization of an external positive-lower-density theorem

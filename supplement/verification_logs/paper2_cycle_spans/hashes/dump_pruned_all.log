@@ -1,0 +1,7 @@
+# start 2026-12-28T18:24:00Z  file=<project>/Publication_Review/11_cycle_lean/work/audit/DumpPrunedAll.lean  sha256=dbcd0e9cff45df46a1e7d4015b57bb3c8c78d0ed189971964deead3f02f03d23
+# LEAN_PATH=<project>/Publication_Review/11_cycle_lean/work/build_pa/lib:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/mathlib/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/batteries/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/Qq/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/aesop/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/proofwidgets/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/importGraph/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/LeanSearchClient/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/plausible/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/Cli/.lake/build/lib/lean:<elan>/toolchains/leanprover--lean4---v4.36.0/lib/lean
+T289DUMP wrote 8689 constants to <project>/Publication_Review/11_cycle_lean/logs/hashes/pruned_all.tsv
+real 5.72
+user 2.72
+sys 1.72
+# end 2026-12-28T18:24:05Z rc=0

@@ -1,0 +1,99 @@
+theorem Coverage.Shade.affine_wide :
+  forall {d p k : Nat},
+  LT.lt (OfNat.ofNat 0) d → LT.lt (OfNat.ofNat 0) p → LE.le (OfNat.ofNat 29) k → LE.le
+      (HMul.hMul (HPow.hPow (OfNat.ofNat 3) k) p) (HPow.hPow (OfNat.ofNat 4) k) →
+  (forall (x : Nat),
+  LE.le (HPow.hPow (HPow.hPow (OfNat.ofNat 2) k) (OfNat.ofNat 2))
+    (HMul.hMul (HMul.hMul (OfNat.ofNat 4) (HAdd.hAdd (HMul.hMul (OfNat.ofNat 3) k) (OfNat.ofNat 1)))
+      (HPow.hPow (Coverage.Shade.hits (Coverage.Shade.late d x p k) k) (OfNat.ofNat 2)))) :=
+  _
+
+theorem Coverage.Shade.affine_lower :
+  forall {d p k : Nat},
+  LT.lt (OfNat.ofNat 0) d → LT.lt (OfNat.ofNat 0) p → LE.le (OfNat.ofNat 29) k → Coverage.Shade.FitsPrice k p →
+  (forall (x : Nat),
+  LE.le (HPow.hPow (HPow.hPow (OfNat.ofNat 2) k) (OfNat.ofNat 2))
+    (HMul.hMul (HMul.hMul (OfNat.ofNat 4) (HAdd.hAdd (HMul.hMul (OfNat.ofNat 3) k) (OfNat.ofNat 1)))
+      (HPow.hPow (Coverage.Shade.hits (Coverage.Shade.late d x p k) k) (OfNat.ofNat 2)))) :=
+  _
+
+theorem Coverage.Shade.ahead_lower :
+  forall {d p k m r : Nat},
+  LT.lt (OfNat.ofNat 0) d → LT.lt (OfNat.ofNat 0) p → LE.le (OfNat.ofNat 8192) k → LE.le
+      (HMul.hMul (HPow.hPow (OfNat.ofNat 3) k) p) (HPow.hPow (OfNat.ofNat 4) k) →
+  LT.lt (OfNat.ofNat 0) r → LE.le m r → LE.le
+      (HMul.hMul (HMul.hMul (OfNat.ofNat 192) m) (HPow.hPow r (OfNat.ofNat 2))) k →
+  (forall (x : Nat),
+  LE.le (HPow.hPow (HPow.hPow (OfNat.ofNat 2) k) (OfNat.ofNat 2))
+    (HMul.hMul
+      (HMul.hMul (OfNat.ofNat 4)
+        (HMul.hMul (HPow.hPow (OfNat.ofNat 64) m) (HAdd.hAdd (HMul.hMul (OfNat.ofNat 3) k) (OfNat.ofNat 1))))
+      (HPow.hPow (Coverage.Shade.hits (Coverage.Shade.late d x p (HAdd.hAdd k (HMul.hMul m r))) k) (OfNat.ofNat 2)))) :=
+  _
+
+theorem Coverage.Shade.span_count :
+  forall {d p k : Nat},
+  LT.lt (OfNat.ofNat 0) d → LT.lt (OfNat.ofNat 0) p → LE.le (HPow.hPow (OfNat.ofNat 2) (OfNat.ofNat 24)) k → LE.le
+      (HMul.hMul (HPow.hPow (OfNat.ofNat 3) k) p) (HPow.hPow (OfNat.ofNat 4) k) →
+  (forall (x : Nat),
+  LE.le (HPow.hPow (OfNat.ofNat 2) k)
+    (HMul.hMul (HMul.hMul (OfNat.ofNat 4) k)
+      (Coverage.Shade.hits (Coverage.Shade.late d x p (Coverage.Shade.spanLog k)) k))) :=
+  _
+
+theorem Coverage.Shade.span_lower :
+  forall {d p k A : Nat},
+  LT.lt (OfNat.ofNat 0) d → LT.lt (OfNat.ofNat 0) p → LE.le (OfNat.ofNat 8192) k → LE.le
+      (HMul.hMul (OfNat.ofNat 3) p) k →
+  LE.le (HMul.hMul (OfNat.ofNat 192) (HPow.hPow (Coverage.Shade.spanBase A) (OfNat.ofNat 3))) k → (forall (x : Nat),
+  LE.le (HPow.hPow (HPow.hPow (OfNat.ofNat 2) k) (OfNat.ofNat 2))
+    (HMul.hMul
+      (HMul.hMul
+        (HPow.hPow (HMul.hMul (OfNat.ofNat 2) (HPow.hPow (OfNat.ofNat 8) (Coverage.Shade.spanBase A))) (OfNat.ofNat 2))
+        (HAdd.hAdd (HMul.hMul (OfNat.ofNat 3) k) (OfNat.ofNat 1)))
+      (HPow.hPow (Coverage.Shade.hits (Coverage.Shade.late d x p (Coverage.Shade.spanFixed A k)) k)
+        (OfNat.ofNat 2)))) :=
+  _
+
+theorem Coverage.Shade.span_sparse :
+  forall {d x p : Nat} {c : Nat → Nat},
+  LT.lt (OfNat.ofNat 0) d → LT.lt (OfNat.ofNat 0) p → Coverage.Shade.Passes d x p c → (forall (A : Nat),
+  Summable (Coverage.Shade.shortCharge c (Coverage.Shade.spanFixed A)) (SummationFilter.unconditional Nat)) :=
+  _
+
+theorem Coverage.Shade.span_harm :
+  forall {d x p : Nat} {c : Nat → Nat},
+  LT.lt (OfNat.ofNat 0) d → LT.lt (OfNat.ofNat 0) p → Coverage.Shade.Passes d x p c → Summable
+    (Coverage.Shade.spanCharge c) (SummationFilter.unconditional Nat) :=
+  _
+
+theorem Coverage.Shade.span_necessary :
+  forall {d x p : Nat} {c : Nat → Nat},
+  LT.lt (OfNat.ofNat 0) d → LT.lt (OfNat.ofNat 0) p → Coverage.Shade.Passes d x p c → (forall (M : Nat),
+  Exists (fun (k : Nat) => And (LE.le M k) (LT.lt (Coverage.Shade.spanLog k) (c k)))) :=
+  _
+
+theorem Coverage.Shade.clock_peel :
+  forall {d : Nat},
+  LT.lt (OfNat.ofNat 0) d → (forall (x : Nat),
+  Exists
+    (fun (a : Nat) =>
+    Exists
+      (fun (b : Nat) =>
+      And (Odd a)
+        (And (LE.le a (HPow.hPow d (OfNat.ofNat 2)))
+          (forall (p k n : Nat), Coverage.Shade.late a b p k n → Coverage.Shade.late d x p k n))))) :=
+  _
+
+theorem Coverage.Sep.measure :
+  forall {u v : Nat},
+  LT.lt (OfNat.ofNat 0) v → LE.le (OfNat.ofNat 1)
+    (HMul.hMul (HPow.hPow (HMul.hMul (OfNat.ofNat 4) (Nat.cast v)) (OfNat.ofNat 80)) (abs (Coverage.Sep.delta u v))) :=
+  _
+
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+

@@ -1,0 +1,49 @@
+# Public Lean project for Paper 1, Part I (adjacent unit pairs). Prepared by T307 on 2026-12-28
+# from the internal minimal project; see README.md. Only dependency: Mathlib v4.36.0
+# (commit fc4f59e577feb1a4956671bc04ac18aaaf8cd842).
+name = "Paper1AdjacentOrbitsPublic"
+version = "0.1.0"
+defaultTargets = ["Paper1"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+# --- base definitions (from the project's shared library) ---
+[[lean_lib]]
+name = "Collatz"
+leanOptions = { pp.unicode.fun = true, relaxedAutoImplicit = false, autoImplicit = false, maxSynthPendingDepth = 3 }
+
+[[lean_lib]]
+name = "InverseBudget"
+
+[[lean_lib]]
+name = "InverseBarrier"
+
+[[lean_lib]]
+name = "InverseOpt"
+
+[[lean_lib]]
+name = "Comparator"
+
+[[lean_lib]]
+name = "Drift"
+
+[[lean_lib]]
+name = "FirstMerge"
+
+# --- the research library (only the modules needed here) ---
+[[lean_lib]]
+name = "Coverage"
+leanOptions = { autoImplicit = false }
+
+# --- targets ---
+# lake build Paper1.Exponent801   : the exponent 0.801 criteria
+# lake build Paper1.Conditional   : endpoint results (some under the hypothesis BackDensity),
+#                                   counting lemmas and auxiliary progression lemmas
+[[lean_lib]]
+name = "Paper1"
+roots = ["Paper1.Exponent801", "Paper1.Conditional"]
+leanOptions = { autoImplicit = false }

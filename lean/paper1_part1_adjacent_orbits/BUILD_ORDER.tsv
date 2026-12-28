@@ -1,0 +1,124 @@
+# module<TAB>source file<TAB>lean options (topological order: every module after all of its imports)
+Collatz.Basic.Defs	Collatz/Basic/Defs.lean	-Dpp.unicode.fun=true -DrelaxedAutoImplicit=false -DautoImplicit=false -DmaxSynthPendingDepth=3
+InverseBudget	InverseBudget.lean	
+Coverage.Words	Coverage/Words.lean	-DautoImplicit=false
+Coverage.Cylinder	Coverage/Cylinder.lean	-DautoImplicit=false
+Coverage.Tree	Coverage/Tree.lean	-DautoImplicit=false
+Coverage.Prefix	Coverage/Prefix.lean	-DautoImplicit=false
+Coverage.Packing	Coverage/Packing.lean	-DautoImplicit=false
+Coverage.Law	Coverage/Law.lean	-DautoImplicit=false
+Coverage.Lift	Coverage/Lift.lean	-DautoImplicit=false
+Coverage.Forward	Coverage/Forward.lean	-DautoImplicit=false
+Coverage.Gate	Coverage/Gate.lean	-DautoImplicit=false
+Coverage.Shift	Coverage/Shift.lean	-DautoImplicit=false
+Coverage.Drift	Coverage/Drift.lean	-DautoImplicit=false
+Coverage.Fiber	Coverage/Fiber.lean	-DautoImplicit=false
+Coverage.Point	Coverage/Point.lean	-DautoImplicit=false
+Coverage.Return	Coverage/Return.lean	-DautoImplicit=false
+Coverage.Layer	Coverage/Layer.lean	-DautoImplicit=false
+InverseBarrier	InverseBarrier.lean	
+InverseOpt	InverseOpt.lean	
+Comparator	Comparator.lean	
+Drift	Drift.lean	
+FirstMerge.Branch	FirstMerge/Branch.lean	
+FirstMerge.Count	FirstMerge/Count.lean	
+FirstMerge.Score	FirstMerge/Score.lean	
+FirstMerge.Loop	FirstMerge/Loop.lean	
+FirstMerge.Cheap	FirstMerge/Cheap.lean	
+FirstMerge.Goal	FirstMerge/Goal.lean	
+Coverage.Limit	Coverage/Limit.lean	-DautoImplicit=false
+Coverage.TintDigits	Coverage/TintDigits.lean	-DautoImplicit=false
+Coverage.TintJump	Coverage/TintJump.lean	-DautoImplicit=false
+Coverage.TintFlat	Coverage/TintFlat.lean	-DautoImplicit=false
+Coverage.TintBase	Coverage/TintBase.lean	-DautoImplicit=false
+Coverage.TintBand	Coverage/TintBand.lean	-DautoImplicit=false
+Coverage.TintRoot	Coverage/TintRoot.lean	-DautoImplicit=false
+Coverage.ShadeUnit	Coverage/ShadeUnit.lean	-DautoImplicit=false
+Coverage.ShadeSpace	Coverage/ShadeSpace.lean	-DautoImplicit=false
+Coverage.ShadeShrink	Coverage/ShadeShrink.lean	-DautoImplicit=false
+Coverage.ShadeZero	Coverage/ShadeZero.lean	-DautoImplicit=false
+Coverage.ShadeSum	Coverage/ShadeSum.lean	-DautoImplicit=false
+Coverage.ShadeResolve	Coverage/ShadeResolve.lean	-DautoImplicit=false
+Coverage.ShadeCorrect	Coverage/ShadeCorrect.lean	-DautoImplicit=false
+Coverage.ShadePowers	Coverage/ShadePowers.lean	-DautoImplicit=false
+Coverage.ShadeNear	Coverage/ShadeNear.lean	-DautoImplicit=false
+Coverage.ShadeFence	Coverage/ShadeFence.lean	-DautoImplicit=false
+Coverage.ShadeLinear	Coverage/ShadeLinear.lean	-DautoImplicit=false
+Coverage.ShadePrimitive	Coverage/ShadePrimitive.lean	-DautoImplicit=false
+Coverage.ShadeSign	Coverage/ShadeSign.lean	-DautoImplicit=false
+Coverage.ShadeRigid	Coverage/ShadeRigid.lean	-DautoImplicit=false
+Coverage.ShadePair	Coverage/ShadePair.lean	-DautoImplicit=false
+Coverage.ShadeTriple	Coverage/ShadeTriple.lean	-DautoImplicit=false
+Coverage.ShadeOdd	Coverage/ShadeOdd.lean	-DautoImplicit=false
+Coverage.ShadeLift	Coverage/ShadeLift.lean	-DautoImplicit=false
+Coverage.ShadeMove	Coverage/ShadeMove.lean	-DautoImplicit=false
+Coverage.ShadeBoth	Coverage/ShadeBoth.lean	-DautoImplicit=false
+Coverage.ShadeTable	Coverage/ShadeTable.lean	-DautoImplicit=false
+Coverage.ShadeLedger	Coverage/ShadeLedger.lean	-DautoImplicit=false
+Coverage.ShadeRadix	Coverage/ShadeRadix.lean	-DautoImplicit=false
+Coverage.ShadeEdge	Coverage/ShadeEdge.lean	-DautoImplicit=false
+Coverage.ShadeSplit	Coverage/ShadeSplit.lean	-DautoImplicit=false
+Coverage.ShadeGrow	Coverage/ShadeGrow.lean	-DautoImplicit=false
+Coverage.ShadeKill	Coverage/ShadeKill.lean	-DautoImplicit=false
+Coverage.ShadeExcess	Coverage/ShadeExcess.lean	-DautoImplicit=false
+Coverage.ShadeStop	Coverage/ShadeStop.lean	-DautoImplicit=false
+Coverage.ShadeEqual	Coverage/ShadeEqual.lean	-DautoImplicit=false
+Coverage.ShadeSplitRoot	Coverage/ShadeSplitRoot.lean	-DautoImplicit=false
+Coverage.ShadeMeetRoot	Coverage/ShadeMeetRoot.lean	-DautoImplicit=false
+Coverage.ShadeRing	Coverage/ShadeRing.lean	-DautoImplicit=false
+Coverage.ShadePrefix	Coverage/ShadePrefix.lean	-DautoImplicit=false
+Coverage.ShadeOften	Coverage/ShadeOften.lean	-DautoImplicit=false
+Coverage.ShadeMany	Coverage/ShadeMany.lean	-DautoImplicit=false
+Coverage.ShadeCountRoot	Coverage/ShadeCountRoot.lean	-DautoImplicit=false
+Paper1.Exponent801	Paper1/Exponent801.lean	-DautoImplicit=false
+Coverage.EndLayer	Coverage/EndLayer.lean	-DautoImplicit=false
+Coverage.EndTotal	Coverage/EndTotal.lean	-DautoImplicit=false
+Coverage.EndSweep	Coverage/EndSweep.lean	-DautoImplicit=false
+Coverage.EndPoint	Coverage/EndPoint.lean	-DautoImplicit=false
+Coverage.EndTail	Coverage/EndTail.lean	-DautoImplicit=false
+Coverage.EndLimit	Coverage/EndLimit.lean	-DautoImplicit=false
+Coverage.EndFades	Coverage/EndFades.lean	-DautoImplicit=false
+Coverage.EndFixed	Coverage/EndFixed.lean	-DautoImplicit=false
+Coverage.EndConstant	Coverage/EndConstant.lean	-DautoImplicit=false
+Coverage.EndOdd	Coverage/EndOdd.lean	-DautoImplicit=false
+Coverage.EndRec	Coverage/EndRec.lean	-DautoImplicit=false
+Coverage.EndLift	Coverage/EndLift.lean	-DautoImplicit=false
+Coverage.EndEvery	Coverage/EndEvery.lean	-DautoImplicit=false
+Coverage.EndFull	Coverage/EndFull.lean	-DautoImplicit=false
+Coverage.EndPin	Coverage/EndPin.lean	-DautoImplicit=false
+Coverage.HarmRing	Coverage/HarmRing.lean	-DautoImplicit=false
+Coverage.HarmPrefix	Coverage/HarmPrefix.lean	-DautoImplicit=false
+Coverage.EndEqual	Coverage/EndEqual.lean	-DautoImplicit=false
+Coverage.EndSplitRoot	Coverage/EndSplitRoot.lean	-DautoImplicit=false
+Coverage.HarmCount	Coverage/HarmCount.lean	-DautoImplicit=false
+Coverage.EndMeetRoot	Coverage/EndMeetRoot.lean	-DautoImplicit=false
+Coverage.ApPick	Coverage/ApPick.lean	-DautoImplicit=false
+Coverage.ApShift	Coverage/ApShift.lean	-DautoImplicit=false
+Coverage.ApLadder	Coverage/ApLadder.lean	-DautoImplicit=false
+Coverage.ApStride	Coverage/ApStride.lean	-DautoImplicit=false
+Coverage.ApMove	Coverage/ApMove.lean	-DautoImplicit=false
+Coverage.ApRefine	Coverage/ApRefine.lean	-DautoImplicit=false
+Coverage.ApSeven	Coverage/ApSeven.lean	-DautoImplicit=false
+Coverage.ApEven	Coverage/ApEven.lean	-DautoImplicit=false
+Coverage.ApPeel	Coverage/ApPeel.lean	-DautoImplicit=false
+Coverage.ApHalf	Coverage/ApHalf.lean	-DautoImplicit=false
+Coverage.ApDouble	Coverage/ApDouble.lean	-DautoImplicit=false
+Coverage.ApBranches	Coverage/ApBranches.lean	-DautoImplicit=false
+Coverage.ApWord	Coverage/ApWord.lean	-DautoImplicit=false
+Coverage.ApAdvance	Coverage/ApAdvance.lean	-DautoImplicit=false
+Coverage.ApTranslate	Coverage/ApTranslate.lean	-DautoImplicit=false
+Coverage.ApBase	Coverage/ApBase.lean	-DautoImplicit=false
+Coverage.ApOrder	Coverage/ApOrder.lean	-DautoImplicit=false
+Coverage.ApSpin	Coverage/ApSpin.lean	-DautoImplicit=false
+Coverage.ApFixed	Coverage/ApFixed.lean	-DautoImplicit=false
+Coverage.ApSeed	Coverage/ApSeed.lean	-DautoImplicit=false
+Coverage.ApRaise	Coverage/ApRaise.lean	-DautoImplicit=false
+Coverage.ApWhole	Coverage/ApWhole.lean	-DautoImplicit=false
+Coverage.ApUnits	Coverage/ApUnits.lean	-DautoImplicit=false
+Coverage.ApFan	Coverage/ApFan.lean	-DautoImplicit=false
+Coverage.ApCover	Coverage/ApCover.lean	-DautoImplicit=false
+Coverage.ApPair	Coverage/ApPair.lean	-DautoImplicit=false
+Coverage.ApPatch	Coverage/ApPatch.lean	-DautoImplicit=false
+Coverage.ApTwist	Coverage/ApTwist.lean	-DautoImplicit=false
+Coverage.ApClock	Coverage/ApClock.lean	-DautoImplicit=false
+Paper1.Conditional	Paper1/Conditional.lean	-DautoImplicit=false

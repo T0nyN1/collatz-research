@@ -1,0 +1,6 @@
+pruned constants: 2423; also in original: 2422; only in pruned: 1
+type hash differs: 0; same type, value hash differs: 1; module differs: 0
+ONLY_PRUNED Coverage.Pay.travel._proof_1_5 Coverage.Transfer thm 2368750495 2741882627
+VALUE_DIFF Coverage.Pay.travel Coverage.Transfer thm
+original constants in shared modules but missing in pruned: 1
+ONLY_ORIGINAL Coverage.Pay.travel._proof_1_7 Coverage.Transfer thm 2368750495 2741882627

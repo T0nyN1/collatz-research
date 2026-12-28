@@ -1,0 +1,15 @@
+# estimate before start: export < 1 min, nanoda about 3 min
+# export 2026-12-28T18:36:04Z: (cd <project>/Publication_Review/11_cycle_lean/work/pruned_all && leanexport PublicRecord -- <581 decls from <project>/Publication_Review/11_cycle_lean/work/nanoda/decls_pa.txt>)
+# LEAN_PATH=<project>/Publication_Review/11_cycle_lean/work/build_pa/lib:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/mathlib/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/batteries/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/Qq/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/aesop/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/proofwidgets/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/importGraph/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/LeanSearchClient/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/plausible/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/Cli/.lake/build/lib/lean:<elan>/toolchains/leanprover--lean4---v4.36.0/lib/lean
+real 18.30
+user 16.41
+sys 1.77
+export rc=0
+# export bytes 359023772 sha256 f1792b7339fdc89a509774a49944bcabd325d09c248076673b511265ddbc4db2
+# nanoda 2026-12-28T18:36:23Z: nanoda_bin <project>/Publication_Review/11_cycle_lean/work/nanoda/cfg_pa.json
+Checked 36976 declarations with no errors
+real 184.23
+user 176.83
+sys 4.07
+nanoda rc=0
+# end 2026-12-28T18:39:27Z

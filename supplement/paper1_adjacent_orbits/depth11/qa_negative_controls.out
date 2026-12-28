@@ -1,0 +1,26 @@
+Negative/boundary controls for the depth-11 certificate (k=11, M=177147, N=531441)
+slack at tightest y=57670: A*w(115340) - R*w(57670) = 20275369; A = 558643 -> decrement 37 breaks it
+- w(57670) +0.1% (rounded up)                          expected FAIL, got FAIL [as expected]: C4 viol=3 first=[57670, 234817, 411964], C4-lift viol=1
+- w(1) = 0                                             expected FAIL, got FAIL [as expected]: C1 viol=1 at [1], C4 viol=4 first=[2, 88574, 265721], C4-lift viol=2
+- w(3) = 1                                             expected FAIL, got FAIL [as expected]: C1 viol=1 at [3], C4 viol=3 first=[3, 177150, 354297], C4-lift viol=1
+- w(2) = 2^32                                          expected FAIL, got FAIL [as expected]: C2 viol=1 at [2], C4 viol=3 first=[2, 177149, 354296], C4-lift viol=1
+- R + 1                                                expected FAIL, got FAIL [as expected]: C4 viol=275564 first=[1, 4, 5], C4-lift viol=118098
+- A + 1                                                expected FAIL, got FAIL [as expected]: C3(A) false
+- B + 1                                                expected FAIL, got FAIL [as expected]: C3(B) false
+- index of line 1000 changed to 1001                   expected FAIL, got FAIL [as expected]: format: line 1000 carries index 1001
+- final line feed removed                              expected FAIL, got FAIL [as expected]: format: file does not end with a line feed; bytes after the last line feed
+- s* = 8407/10000 (s*-s0 = 7/10000)                    expected FAIL, got FAIL [as expected]: C5 false
+- B = 0 (drop the preimage term)                       expected FAIL, got FAIL [as expected]: C4 viol=118098 first=[2, 8, 11], C4-lift viol=39366
+- swap A and B                                         expected FAIL, got FAIL [as expected]: C3(A) false, C4 viol=76020 first=[2, 8, 17], C4-lift viol=25626
+- swap values w(1) <-> w(2)                            expected FAIL, got FAIL [as expected]: C4 viol=4 first=[1, 177148, 265724], C4-lift viol=2
+- w(115340) - 37 (just breaks tightest y)              expected FAIL, got FAIL [as expected]: C4 viol=3 first=[57670, 234817, 411964], C4-lift viol=1
+- w(115340) - 36 (boundary, must still hold)           expected PASS, got PASS [as expected]: all conditions hold
+- w(54674) + 1 = 2^32 (largest entry pushed over W)    expected FAIL, got FAIL [as expected]: C2 viol=1 at [54674]
+- leading zero in value of line 5                      expected FAIL, got FAIL [as expected]: format: line 5 malformed: b'5 0124457505'
+- trailing space on line 7                             expected FAIL, got FAIL [as expected]: format: line 7 malformed: b'7 54119472 '
+- CRLF line endings                                    expected FAIL, got FAIL [as expected]: format: carriage return present; line 0 malformed: b'0 0\r'
+- extra empty line at end                              expected FAIL, got FAIL [as expected]: format: line count 177148 != M = 177147; line 177147 malformed: b''
+- last line deleted                                    expected FAIL, got FAIL [as expected]: format: line count 177146 != M = 177147
+- unmodified file (sanity)                             expected PASS, got PASS [as expected]: all conditions hold
+info: residues r = 2 mod 3 whose minimal lift is not i=0: 26028 of 59049
+ALL CONTROLS AS EXPECTED

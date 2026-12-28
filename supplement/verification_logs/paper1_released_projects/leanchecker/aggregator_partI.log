@@ -1,0 +1,6 @@
+# start 2026-12-28T19:56:21Z  file=<SCRATCH>/agg/T307PartI.lean  sha256=7b46bdd404e66949354df3bc5d2d40f59f0c8fbeebeab793f97ecd6dfe6deeb0
+# LEAN_PATH=<SCRATCH>/build_I/lib:<MATHLIB_PACKAGES>/mathlib/.lake/build/lib/lean:<MATHLIB_PACKAGES>/batteries/.lake/build/lib/lean:<MATHLIB_PACKAGES>/Qq/.lake/build/lib/lean:<MATHLIB_PACKAGES>/aesop/.lake/build/lib/lean:<MATHLIB_PACKAGES>/proofwidgets/.lake/build/lib/lean:<MATHLIB_PACKAGES>/importGraph/.lake/build/lib/lean:<MATHLIB_PACKAGES>/LeanSearchClient/.lake/build/lib/lean:<MATHLIB_PACKAGES>/plausible/.lake/build/lib/lean:<MATHLIB_PACKAGES>/Cli/.lake/build/lib/lean:<LEAN_TOOLCHAIN>/lib/lean
+real 2.50
+user 1.30
+sys 1.17
+# end 2026-12-28T19:56:23Z rc=0

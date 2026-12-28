@@ -1,0 +1,14 @@
+# negative control 2026-12-28T16:37:20Z: export of fork_drop + least_fork (13276363 bytes, sha256 51b1d1cb2e640aaa8353b5a7d9ef8985d4246e6f469b30bb985521da2a190d7e)
+target Coverage.Direct.least_fork line 257333: value 233783 -> 229751 (donor Coverage.Direct.fork_drop line 252872)
+# diff lines between untampered and tampered: 2
+## untampered
+Checked 3910 declarations with no typechecker errors, 1 pretty printer errors: [
+    "Unable to print axioms",
+]
+rc=0
+## tampered (least_fork's proof term replaced by fork_drop's)
+
+thread 'main' (12326281) panicked at src/tc.rs:955:71:
+assertion failed: self.def_eq(u, v)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+rc=101

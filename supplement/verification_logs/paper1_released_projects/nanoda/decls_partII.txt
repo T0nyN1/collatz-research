@@ -1,0 +1,10 @@
+Coverage.Shade.affine_wide
+Coverage.Shade.affine_lower
+Coverage.Shade.ahead_lower
+Coverage.Shade.span_count
+Coverage.Shade.span_lower
+Coverage.Shade.span_sparse
+Coverage.Shade.span_harm
+Coverage.Shade.span_necessary
+Coverage.Shade.clock_peel
+Coverage.Sep.measure

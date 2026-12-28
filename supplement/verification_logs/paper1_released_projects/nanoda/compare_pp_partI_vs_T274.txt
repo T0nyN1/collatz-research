@@ -1,0 +1,16 @@
+public blocks 98; shared with internal file 15; differing 1
+SAME Classical.choice.{u}
+SAME Coverage.Shade.end_equal
+DIFF Coverage.Shade.end_full
+SAME Coverage.Shade.end_meet_root
+SAME Coverage.Shade.end_pin
+SAME Coverage.Shade.end_split_root
+SAME Coverage.Shade.harm_count
+SAME Coverage.Shade.harm_prefix
+SAME Coverage.Shade.shade_count_root
+SAME Coverage.Shade.shade_equal
+SAME Coverage.Shade.shade_many
+SAME Coverage.Shade.shade_meet_root
+SAME Coverage.Shade.shade_split_root
+SAME Quot.sound.{u}
+SAME propext

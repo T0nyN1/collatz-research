@@ -1,0 +1,7 @@
+(A) Lemma 15.25 / 15.12 with the report's Gamma for 29<=k<=20000: 252409 cases, 0 failures []
+    smallest margin (bit-length difference, m>=1): (77, 192, 1, 1)
+(B) Remark 14.5 criterion, 29<=k<=8191: 1088 failures; failure ranges [[712, 767], [1440, 1727], [2328, 3071]]
+    min failure 712, max failure 3071
+    holding ranges: [[29, 711], [768, 1439], [1728, 2327], [3072, 8191]] ... last [3072, 8191]
+(C) min |z log3 - u log2| over u in S, |.|<1/2: 0.01355103 at (u,z)=(19,12); 1/74 = 0.01351351; 74*min = 1.002776
+    min over 1<=z<=3000 of max(74,2e^(z/5))*|delta|: 1.002776 at (u,z)=(19,12)  (>= 1 required)

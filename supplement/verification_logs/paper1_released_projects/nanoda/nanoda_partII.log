@@ -1,0 +1,14 @@
+# export 2026-12-28T20:12:48Z: (cd <RELEASE>/paper1B_finite_clocks_public && leanexport Paper1B.Main -- <10 decls from <SCRATCH>/nanoda/decls_partII.txt>)
+# LEAN_PATH=<SCRATCH>/build_II/lib:<MATHLIB_PACKAGES>/mathlib/.lake/build/lib/lean:<MATHLIB_PACKAGES>/batteries/.lake/build/lib/lean:<MATHLIB_PACKAGES>/Qq/.lake/build/lib/lean:<MATHLIB_PACKAGES>/aesop/.lake/build/lib/lean:<MATHLIB_PACKAGES>/proofwidgets/.lake/build/lib/lean:<MATHLIB_PACKAGES>/importGraph/.lake/build/lib/lean:<MATHLIB_PACKAGES>/LeanSearchClient/.lake/build/lib/lean:<MATHLIB_PACKAGES>/plausible/.lake/build/lib/lean:<MATHLIB_PACKAGES>/Cli/.lake/build/lib/lean:<LEAN_TOOLCHAIN>/lib/lean
+real 9.98
+user 8.17
+sys 1.55
+export rc=0
+# export bytes 205170389 sha256 74a1fc3c43f0bbf99ab53b8570b9ed9cb12153942bfdb06ba91c81ef79c24560
+# nanoda 2026-12-28T20:12:59Z: nanoda_bin <SCRATCH>/nanoda/cfg_partII.json
+Checked 32296 declarations with no errors
+real 15.68
+user 15.28
+sys 0.18
+nanoda rc=0
+# end 2026-12-28T20:13:15Z

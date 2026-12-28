@@ -1,0 +1,709 @@
+theorem Coverage.Shade.Preserved.basic :
+  forall {f : Nat → Real}, Coverage.Shade.Preserved f → (forall (n : Nat), Eq (f (Collatz.collatz n)) (f n)) :=
+  _
+
+theorem Coverage.Shade.Preserved.steady :
+  forall {f : Nat → Real}, Coverage.Shade.Preserved f → Coverage.Shade.Steady f :=
+  _
+
+theorem Coverage.Shade.Preserved.unit :
+  forall {f : Nat → Real} (hp : Coverage.Shade.Preserved f) {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → Exists
+    (fun (a : Nat) => And (LT.lt (OfNat.ofNat 0) a) (And (Not (Dvd.dvd (OfNat.ofNat 3) a)) (Eq (f n) (f a)))) :=
+  _
+
+theorem FirstMerge.short_of_all :
+  forall {x : Nat},
+  FirstMerge.AllReachOne → LT.lt (OfNat.ofNat 0) x → Exists
+    (fun (t : Nat) => Eq (InverseOpt.F t x) (OfNat.ofNat 1)) :=
+  _
+
+theorem FirstMerge.ordinary_of_short :
+  forall {x : Nat} (t : Nat),
+  Eq (InverseOpt.F t x) (OfNat.ofNat 1) → Exists
+    (fun (n : Nat) => Eq (Collatz.orbit Collatz.collatz n x) (OfNat.ofNat 1)) :=
+  _
+
+theorem Coverage.Shade.split_unjoined (n : Nat) (h : Coverage.Shade.splitAt n) : Coverage.Shade.unjoined n := _
+
+theorem Coverage.Shade.comes_kept : Coverage.Shade.Preserved (Coverage.Shade.flag Coverage.Shade.comes) := _
+
+theorem Coverage.Shade.harm_prefix :
+  forall {f : Nat → Real},
+  Iff (Coverage.Shade.Light (OfNat.ofNat 1) f)
+    (Summable (Coverage.Shade.massAt f) (SummationFilter.unconditional Nat)) :=
+  _
+
+theorem Coverage.Shade.harm_count (P : Nat → Prop) :
+  Iff (Coverage.Shade.HarmSet P) (Summable (Coverage.Shade.ratio P) (SummationFilter.unconditional Nat)) :=
+  _
+
+theorem Coverage.Shade.harm_ring (f : Nat → Real) (k : Nat) :
+  LE.le
+    (Finset.sum (Finset.range (HPow.hPow (OfNat.ofNat 2) k))
+      (fun (i : Nat) => Coverage.Shade.charge (OfNat.ofNat 1) f (HAdd.hAdd (HPow.hPow (OfNat.ofNat 2) k) i)))
+    (HMul.hMul (Coverage.Shade.massAt f (HAdd.hAdd k (OfNat.ofNat 1))) (OfNat.ofNat 2)) :=
+  _
+
+theorem Coverage.Shade.shade_pair :
+  forall {s : Real} {f : Nat → Real},
+  LE.le (OfNat.ofNat 0) s → Coverage.Shade.Steady f → Coverage.Shade.Light s (Coverage.Shade.defect f) → And
+    (Coverage.Shade.Light s
+      (fun (n : Nat) => HSub.hSub (Coverage.Shade.pairAvg (Coverage.Shade.row f) n) (Coverage.Shade.row f n)))
+    (LE.le
+      (Coverage.Shade.total s
+        (fun (n : Nat) => HSub.hSub (Coverage.Shade.pairAvg (Coverage.Shade.row f) n) (Coverage.Shade.row f n)))
+      (HMul.hMul (HDiv.hDiv (HAdd.hAdd (HPow.hPow (OfNat.ofNat 2) s) (OfNat.ofNat 1)) (OfNat.ofNat 2))
+        (Coverage.Shade.total s (Coverage.Shade.defect f)))) :=
+  _
+
+theorem Coverage.Shade.shade_triple :
+  forall {s : Real} {f : Nat → Real},
+  LE.le (OfNat.ofNat 0) s → Coverage.Shade.Steady f → Coverage.Shade.Light s (Coverage.Shade.defect f) →
+  Coverage.Shade.Light s
+    (fun (n : Nat) => HSub.hSub (Coverage.Shade.tripleAvg (Coverage.Shade.row f) n) (Coverage.Shade.row f n)) :=
+  _
+
+theorem Coverage.Shade.defect_even :
+  forall {f : Nat → Real},
+  Coverage.Shade.Steady f → (forall (n : Nat),
+  Eq (HSub.hSub (Coverage.Shade.row f (HMul.hMul (OfNat.ofNat 2) n)) (Coverage.Shade.row f n))
+    (Coverage.Shade.defect f (HMul.hMul (OfNat.ofNat 2) n))) :=
+  _
+
+theorem Coverage.Shade.defect_odd :
+  forall {f : Nat → Real},
+  Coverage.Shade.Steady f → (forall (n : Nat),
+  Eq
+    (HSub.hSub (Coverage.Shade.row f (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) n) (OfNat.ofNat 1)))
+      (Coverage.Shade.row f n)) (Neg.neg (Coverage.Shade.defect f n))) :=
+  _
+
+theorem Coverage.Shade.defect_side :
+  forall {f : Nat → Real},
+  Coverage.Shade.Steady f → (forall (n : Nat),
+  And
+    (Eq (HSub.hSub (Coverage.Shade.row f (HMul.hMul (OfNat.ofNat 3) n)) (Coverage.Shade.row f n))
+      (HSub.hSub (Coverage.Shade.defect f (HMul.hMul (OfNat.ofNat 2) n))
+        (Coverage.Shade.turnError f (HMul.hMul (OfNat.ofNat 3) n))))
+    (Eq
+      (HSub.hSub (Coverage.Shade.row f (HAdd.hAdd (HMul.hMul (OfNat.ofNat 3) n) (OfNat.ofNat 2)))
+        (Coverage.Shade.row f n))
+      (HSub.hSub
+        (HSub.hSub (Neg.neg (Coverage.Shade.defect f (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) n) (OfNat.ofNat 1))))
+          (Coverage.Shade.defect f n))
+        (Coverage.Shade.turnError f (HAdd.hAdd (HMul.hMul (OfNat.ofNat 3) n) (OfNat.ofNat 2)))))) :=
+  _
+
+theorem Coverage.Shade.defect_mid :
+  forall {f : Nat → Real},
+  Coverage.Shade.Steady f → (forall (n : Nat),
+  Eq
+    (HSub.hSub (Coverage.Shade.row f (HAdd.hAdd (HMul.hMul (OfNat.ofNat 3) n) (OfNat.ofNat 1)))
+      (Coverage.Shade.row f n))
+    (HSub.hSub
+      (HSub.hSub (Neg.neg (Coverage.Shade.defect f (HAdd.hAdd (HMul.hMul (OfNat.ofNat 4) n) (OfNat.ofNat 1))))
+        (Coverage.Shade.turnError f (HAdd.hAdd (HMul.hMul (OfNat.ofNat 6) n) (OfNat.ofNat 2))))
+      (Coverage.Shade.defect f (HAdd.hAdd (HMul.hMul (OfNat.ofNat 6) n) (OfNat.ofNat 2))))) :=
+  _
+
+theorem Coverage.Shade.shade_near (ε : Real) (a._@._internal._hyg.0 : LT.lt (OfNat.ofNat 0) ε) :
+  Exists
+    (fun (a : Nat) =>
+    Exists
+      (fun (b : Nat) =>
+      And (Coverage.Shade.Smooth a)
+        (And (Coverage.Shade.Smooth b)
+          (And (LT.lt (OfNat.ofNat 1) (HDiv.hDiv (Nat.cast a) (Nat.cast b)))
+            (LT.lt (HDiv.hDiv (Nat.cast a) (Nat.cast b)) (HAdd.hAdd (OfNat.ofNat 1) ε)))))) :=
+  _
+
+theorem Coverage.Shade.shade_primitive :
+  forall {g : Nat → Real},
+  (forall (n : Nat), LE.le (OfNat.ofNat 0) (g n)) → Eq (Coverage.Shade.pairAvg g) g → Eq
+      (Coverage.Shade.tripleAvg g) g →
+  (forall (n : Nat),
+  Eq (g n) (g (OfNat.ofNat 0))) :=
+  _
+
+theorem Coverage.Shade.shade_unit :
+  forall {s : Real} (hs : LE.le (OfNat.ofNat 0) s) {b r : Nat} (hr : LT.lt r b) (x : Real) (n : Nat),
+  LE.le (HDiv.hDiv (abs x) (Coverage.Shade.toll s n))
+    (HMul.hMul (HPow.hPow (Nat.cast b) s) (HDiv.hDiv (abs x) (Coverage.Shade.toll s (HAdd.hAdd (HMul.hMul b n) r)))) :=
+  _
+
+theorem Coverage.Shade.shade_space :
+  forall {s : Real} {f : Nat → Real},
+  LE.le (OfNat.ofNat 0) s → Coverage.Shade.Light s f → (forall {b r : Nat},
+  LT.lt r b → Coverage.Shade.Light s (fun (n : Nat) => f (HAdd.hAdd (HMul.hMul b n) r))) :=
+  _
+
+theorem Coverage.Shade.shade_shrink :
+  forall {s : Real} {f : Nat → Real},
+  LE.le (OfNat.ofNat 0) s → Coverage.Shade.Light s f → And (Coverage.Shade.Light s (Coverage.Shade.pairAvg f))
+    (LE.le (Coverage.Shade.total s (Coverage.Shade.pairAvg f))
+      (HMul.hMul (Coverage.Shade.rate s) (Coverage.Shade.total s f))) :=
+  _
+
+theorem Coverage.Shade.shade_resolve :
+  forall {s : Real} {f : Nat → Real},
+  LE.le (OfNat.ofNat 0) s → LT.lt s (OfNat.ofNat 1) → Coverage.Shade.Light s f → And
+    (Coverage.Shade.Light s (Coverage.Shade.series f))
+    (And
+      (LE.le (Coverage.Shade.total s (Coverage.Shade.series f))
+        (HMul.hMul (Inv.inv (HSub.hSub (OfNat.ofNat 1) (Coverage.Shade.rate s))) (Coverage.Shade.total s f)))
+      (forall (n : Nat),
+      Eq (Coverage.Shade.series f n) (HAdd.hAdd (f n) (Coverage.Shade.pairAvg (Coverage.Shade.series f) n)))) :=
+  _
+
+theorem Coverage.Shade.shade_correct :
+  forall {s : Real} {g : Nat → Real},
+  LE.le (OfNat.ofNat 0) s → LT.lt s (OfNat.ofNat 1) → Coverage.Shade.Light s
+      (fun (n : Nat) => HSub.hSub (Coverage.Shade.pairAvg g n) (g n)) →
+  Coverage.Shade.Light s (fun (n : Nat) => HSub.hSub (Coverage.Shade.tripleAvg g n) (g n)) → Exists
+    (fun (h : Nat → Real) =>
+    And (Eq (Coverage.Shade.pairAvg h) h)
+      (And (Eq (Coverage.Shade.tripleAvg h) h)
+        (And (Coverage.Shade.Light s (fun (n : Nat) => HSub.hSub (h n) (g n)))
+          (LE.le (Coverage.Shade.total s (fun (n : Nat) => HSub.hSub (h n) (g n)))
+            (HMul.hMul (Inv.inv (HSub.hSub (OfNat.ofNat 1) (Coverage.Shade.rate s)))
+              (Coverage.Shade.total s (fun (n : Nat) => HSub.hSub (Coverage.Shade.pairAvg g n) (g n)))))))) :=
+  _
+
+theorem Coverage.Shade.shade_sign :
+  forall {s : Real} {f g : Nat → Real},
+  LE.le (OfNat.ofNat 0) s → LT.lt s (OfNat.ofNat 1) → (forall (n : Nat), LE.le (OfNat.ofNat 0) (g n)) → Eq
+      (Coverage.Shade.pairAvg f) f →
+  Coverage.Shade.Light s (fun (i : Nat) => HSub.hSub (f i) (g i)) → (forall (n : Nat),
+  LE.le (OfNat.ofNat 0) (f n)) :=
+  _
+
+theorem Coverage.Shade.shade_rigid :
+  forall {s : Real} {g : Nat → Real},
+  LE.le (OfNat.ofNat 0) s → LT.lt s (OfNat.ofNat 1) → (forall (n : Nat), LE.le (OfNat.ofNat 0) (g n)) →
+  Coverage.Shade.Light s (fun (n : Nat) => HSub.hSub (Coverage.Shade.pairAvg g n) (g n)) → Coverage.Shade.Light s
+      (fun (n : Nat) => HSub.hSub (Coverage.Shade.tripleAvg g n) (g n)) →
+  Exists
+    (fun (c : Real) =>
+    And (LE.le (OfNat.ofNat 0) c)
+      (And (Coverage.Shade.Light s (fun (n : Nat) => HSub.hSub c (g n)))
+        (LE.le (Coverage.Shade.total s (fun (n : Nat) => HSub.hSub c (g n)))
+          (HMul.hMul (Inv.inv (HSub.hSub (OfNat.ofNat 1) (Coverage.Shade.rate s)))
+            (Coverage.Shade.total s (fun (n : Nat) => HSub.hSub (Coverage.Shade.pairAvg g n) (g n))))))) :=
+  _
+
+theorem Coverage.Shade.shade_move :
+  forall {s : Real} {f : Nat → Real},
+  LT.lt (OfNat.ofNat 0) s → LT.lt s (OfNat.ofNat 1) → (forall (n : Nat), LE.le (OfNat.ofNat 0) (f n)) →
+  Coverage.Shade.Steady f → Iff (Coverage.Shade.Light s (Coverage.Shade.defect f))
+    (Exists (fun (c : Real) => Coverage.Shade.Light s (fun (n : Nat) => HSub.hSub c (f n)))) :=
+  _
+
+theorem Coverage.Shade.shade_both :
+  forall {s : Real} {f : Nat → Real},
+  LT.lt (OfNat.ofNat 0) s → LT.lt s (OfNat.ofNat 1) → Coverage.Shade.TwoValued f → Coverage.Shade.Steady f → Iff
+    (Coverage.Shade.Light s (Coverage.Shade.defect f))
+    (Or (Coverage.Shade.Light s f) (Coverage.Shade.Light s (fun (n : Nat) => HSub.hSub (OfNat.ofNat 1) (f n)))) :=
+  _
+
+theorem Coverage.Shade.end_layer (f : Nat → Real) (K : Nat) :
+  LE.le
+    (HAdd.hAdd (Coverage.Shade.massAt f K)
+      (HDiv.hDiv (Coverage.Shade.runSum (Coverage.Shade.massAt f) K) (OfNat.ofNat 2)))
+    (Coverage.Shade.runSum (Coverage.Shade.charge (OfNat.ofNat 1) f) (HPow.hPow (OfNat.ofNat 2) K)) :=
+  _
+
+theorem Coverage.Shade.end_total :
+  forall {f : Nat → Real},
+  Coverage.Shade.Light (OfNat.ofNat 1) f → And
+    (Summable (Coverage.Shade.massAt f) (SummationFilter.unconditional Nat))
+    (LE.le (tsum (fun (k : Nat) => Coverage.Shade.massAt f k) (SummationFilter.unconditional Nat))
+      (HMul.hMul (OfNat.ofNat 2) (Coverage.Shade.total (OfNat.ofNat 1) f))) :=
+  _
+
+theorem Coverage.Shade.end_sweep (f : Nat → Real) (k j : Nat) :
+  LE.le (Coverage.Shade.massAt (Coverage.Shade.sweep f j) k) (Coverage.Shade.massAt f (HAdd.hAdd j k)) :=
+  _
+
+theorem Coverage.Shade.end_point :
+  forall {f : Nat → Real},
+  Summable (Coverage.Shade.massAt f) (SummationFilter.unconditional Nat) → (forall (n : Nat),
+  Summable (fun (j : Nat) => abs (Coverage.Shade.sweep f j n)) (SummationFilter.unconditional Nat)) :=
+  _
+
+theorem Coverage.Shade.end_limit :
+  forall {g : Nat → Real},
+  Summable (Coverage.Shade.massAt (Coverage.Shade.delta g)) (SummationFilter.unconditional Nat) → (forall (n : Nat),
+  Filter.Tendsto (fun (j : Nat) => Coverage.Shade.sweep g j n) Filter.atTop (nhds (Coverage.Shade.corrected g n))) :=
+  _
+
+theorem Coverage.Shade.end_fixed :
+  forall {g : Nat → Real},
+  (forall (n : Nat), LE.le (OfNat.ofNat 0) (g n)) → Summable (Coverage.Shade.massAt (Coverage.Shade.delta g))
+      (SummationFilter.unconditional Nat) →
+  Coverage.Shade.Fades (Coverage.Shade.gamma3 g) → And
+    (forall (n : Nat), LE.le (OfNat.ofNat 0) (Coverage.Shade.corrected g n))
+    (And (Eq (Coverage.Shade.pairAvg (Coverage.Shade.corrected g)) (Coverage.Shade.corrected g))
+      (Eq (Coverage.Shade.tripleAvg (Coverage.Shade.corrected g)) (Coverage.Shade.corrected g))) :=
+  _
+
+theorem Coverage.Shade.end_constant :
+  forall {g : Nat → Real},
+  (forall (n : Nat), LE.le (OfNat.ofNat 0) (g n)) → Summable (Coverage.Shade.massAt (Coverage.Shade.delta g))
+      (SummationFilter.unconditional Nat) →
+  Coverage.Shade.Fades (Coverage.Shade.gamma3 g) → Exists
+    (fun (c : Real) =>
+    And (LE.le (OfNat.ofNat 0) c)
+      (And (Coverage.Shade.Fades (fun (n : Nat) => HSub.hSub c (g n)))
+        (forall (k : Nat),
+        LE.le (Coverage.Shade.massAt (fun (n : Nat) => HSub.hSub c (g n)) k)
+          (tsum (fun (j : Nat) => Coverage.Shade.massAt (Coverage.Shade.delta g) (HAdd.hAdd j k))
+            (SummationFilter.unconditional Nat))))) :=
+  _
+
+theorem Coverage.Shade.end_tail :
+  forall {f : Nat → Real},
+  Summable (Coverage.Shade.massAt f) (SummationFilter.unconditional Nat) → And
+    (forall (k : Nat),
+    LE.le (Coverage.Shade.massAt (Coverage.Shade.series f) k)
+      (tsum (fun (n : Nat) => Coverage.Shade.massAt f (HAdd.hAdd n k)) (SummationFilter.unconditional Nat)))
+    (Coverage.Shade.Fades (Coverage.Shade.series f)) :=
+  _
+
+theorem Coverage.Shade.end_odd :
+  forall {f : Nat → Real},
+  (forall (n : Nat), LE.le (OfNat.ofNat 0) (f n)) → Coverage.Shade.Steady f → Coverage.Shade.Light (OfNat.ofNat 1)
+      (Coverage.Shade.defect f) →
+  Exists
+    (fun (c : Real) =>
+    And (LE.le (OfNat.ofNat 0) c)
+      (Coverage.Shade.Fades
+        (fun (n : Nat) => HSub.hSub c (f (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) n) (OfNat.ofNat 1)))))) :=
+  _
+
+theorem Coverage.Shade.end_lift :
+  forall {f : Nat → Real},
+  (forall (n : Nat), Eq (f (HMul.hMul (OfNat.ofNat 2) n)) (f n)) → Coverage.Shade.Fades
+      (fun (k : Nat) => f (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) k) (OfNat.ofNat 1))) →
+  Coverage.Shade.Fades f :=
+  _
+
+theorem Coverage.Shade.end_rec :
+  forall {u v : Nat → Real},
+  (forall (n : Nat), LE.le (OfNat.ofNat 0) (u n)) → (forall (k : Nat),
+    Eq (u (HAdd.hAdd k (OfNat.ofNat 1))) (HDiv.hDiv (HAdd.hAdd (u k) (v k)) (OfNat.ofNat 2))) →
+  Filter.Tendsto v Filter.atTop (nhds (OfNat.ofNat 0)) → Filter.Tendsto u Filter.atTop (nhds (OfNat.ofNat 0)) :=
+  _
+
+theorem Coverage.Shade.end_every :
+  forall {f : Nat → Real},
+  Coverage.Shade.Fades f → Filter.Tendsto (Coverage.Shade.fullMean f) Filter.atTop (nhds (OfNat.ofNat 0)) :=
+  _
+
+theorem Coverage.Shade.end_full :
+  forall {f : Nat → Real},
+  (forall (n : Nat), LE.le (OfNat.ofNat 0) (f n)) → Coverage.Shade.Steady f → Coverage.Shade.Light (OfNat.ofNat 1)
+      (Coverage.Shade.defect f) →
+  Exists
+    (fun (c : Real) =>
+    And (LE.le (OfNat.ofNat 0) c)
+      (Filter.Tendsto (Coverage.Shade.fullMean (fun (n : Nat) => HSub.hSub c (f n))) Filter.atTop
+        (nhds (OfNat.ofNat 0)))) :=
+  _
+
+theorem Coverage.Shade.shade_table :
+  And (Eq (Coverage.Shade.batch (OfNat.ofNat 14) (OfNat.ofNat 0)) Bool.true)
+    (Eq (Coverage.Shade.batch (OfNat.ofNat 12) (OfNat.ofNat 16384)) Bool.true) :=
+  _
+
+theorem Coverage.Shade.shade_ledger (y : Nat) :
+  And (Iff (Eq (Coverage.Shade.credit y) (OfNat.ofNat 0)) (Eq (HMod.hMod y (OfNat.ofNat 3)) (OfNat.ofNat 0)))
+    (LE.le (HMul.hMul (OfNat.ofNat 1000900) (Coverage.Shade.credit y)) (Coverage.Shade.collected y)) :=
+  _
+
+theorem Coverage.Shade.shade_radix (y : Nat) :
+  And
+    (LE.le (HMul.hMul (OfNat.ofNat 574349) (Coverage.Shade.toll Coverage.Shade.corePower (HMul.hMul (OfNat.ofNat 2) y)))
+      (HMul.hMul (OfNat.ofNat 1000000) (Coverage.Shade.toll Coverage.Shade.corePower y)))
+    (Eq (HMod.hMod y (OfNat.ofNat 3)) (OfNat.ofNat 2) → LE.le
+      (HMul.hMul (OfNat.ofNat 1383161)
+        (Coverage.Shade.toll Coverage.Shade.corePower
+          (HDiv.hDiv (HSub.hSub (HMul.hMul (OfNat.ofNat 2) y) (OfNat.ofNat 1)) (OfNat.ofNat 3))))
+      (HMul.hMul (OfNat.ofNat 1000000) (Coverage.Shade.toll Coverage.Shade.corePower y))) :=
+  _
+
+theorem Coverage.Shade.shade_edge :
+  forall {f : Nat → Real},
+  Coverage.Shade.Preserved f → (forall (y : Nat),
+  LE.le (HMul.hMul (OfNat.ofNat 1000900) (Coverage.Shade.stake f y))
+    (HMul.hMul (OfNat.ofNat 1000000)
+      (HAdd.hAdd (Coverage.Shade.stake f (HMul.hMul (OfNat.ofNat 2) y))
+        (Coverage.Shade.third (Coverage.Shade.stake f) y)))) :=
+  _
+
+theorem Coverage.Shade.shade_split :
+  forall {f : Nat → Real},
+  (forall (n : Nat), LE.le (OfNat.ofNat 0) (f n)) → (forall (N : Nat),
+  LE.le
+    (Coverage.Shade.runSum (fun (i : Nat) => HAdd.hAdd (f (HMul.hMul (OfNat.ofNat 2) i)) (Coverage.Shade.third f i)) N)
+    (Coverage.Shade.runSum f (HMul.hMul (OfNat.ofNat 2) N))) :=
+  _
+
+theorem Coverage.Shade.shade_grow :
+  forall {f : Nat → Real},
+  Coverage.Shade.Preserved f → (forall (N : Nat),
+  And
+    (LE.le
+      (HMul.hMul (HDiv.hDiv (OfNat.ofNat 9) (OfNat.ofNat 10000)) (Coverage.Shade.runSum (Coverage.Shade.stake f) N))
+      (HSub.hSub (Coverage.Shade.runSum (Coverage.Shade.stake f) (HMul.hMul (OfNat.ofNat 2) N))
+        (Coverage.Shade.runSum (Coverage.Shade.stake f) N)))
+    (forall (j : Nat),
+    LE.le (HMul.hMul (HPow.hPow Coverage.Shade.growth j) (Coverage.Shade.runSum (Coverage.Shade.stake f) N))
+      (Coverage.Shade.runSum (Coverage.Shade.stake f) (HMul.hMul (HPow.hPow (OfNat.ofNat 2) j) N)))) :=
+  _
+
+theorem Coverage.Shade.shade_excess :
+  And (LT.lt (HPow.hPow (OfNat.ofNat 2) Coverage.Shade.margin) Coverage.Shade.growth)
+    (forall {f : Nat → Real},
+    Coverage.Shade.Light Coverage.Shade.high f → (forall (N : Nat),
+    LE.le (Coverage.Shade.runSum (Coverage.Shade.stake f) N)
+      (HMul.hMul (HPow.hPow (Nat.cast N) Coverage.Shade.margin)
+        (HMul.hMul (OfNat.ofNat 1048576) (Coverage.Shade.total Coverage.Shade.high f))))) :=
+  _
+
+theorem Coverage.Shade.shade_stop :
+  forall {f : Nat → Real},
+  Coverage.Shade.Preserved f → Coverage.Shade.Light Coverage.Shade.high f → (forall (n : Nat),
+  LT.lt (OfNat.ofNat 0) n → Eq (f n) (OfNat.ofNat 0)) :=
+  _
+
+theorem Coverage.Shade.shade_kill :
+  forall {f : Nat → Real},
+  Coverage.Shade.Preserved f → Coverage.Shade.Light Coverage.Shade.corePower f → (forall (n : Nat),
+  LT.lt (OfNat.ofNat 0) n → Eq (f n) (OfNat.ofNat 0)) :=
+  _
+
+theorem Coverage.Shade.shade_equal :
+  forall {f : Nat → Real},
+  Coverage.Shade.Preserved f → Iff (Coverage.Shade.Light Coverage.Shade.high (Coverage.Shade.defect f))
+    (forall (n : Nat), LT.lt (OfNat.ofNat 0) n → Eq (f n) (f (OfNat.ofNat 1))) :=
+  _
+
+theorem Coverage.Shade.shade_split_root :
+  Iff FirstMerge.AllReachOne (Coverage.Shade.LightSet Coverage.Shade.splitAt) :=
+  _
+
+theorem Coverage.Shade.shade_meet_root :
+  Iff FirstMerge.AllReachOne (Coverage.Shade.LightSet Coverage.Shade.unjoined) :=
+  _
+
+theorem Coverage.Shade.shade_many :
+  forall {s : Real},
+  Not FirstMerge.AllReachOne → LT.lt s Coverage.Shade.high → (forall (C : Real) (M : Nat),
+  Exists
+    (fun (k : Nat) =>
+    And (LE.le M k)
+      (And
+        (LT.lt (HMul.hMul C (HPow.hPow (HPow.hPow (OfNat.ofNat 2) s) k))
+          (Nat.cast (Coverage.Shade.hits Coverage.Shade.splitAt k)))
+        (LE.le (Coverage.Shade.hits Coverage.Shade.splitAt k) (Coverage.Shade.hits Coverage.Shade.unjoined k))))) :=
+  _
+
+theorem Coverage.Shade.shade_prefix :
+  forall {P : Nat → Prop},
+  Summable (Coverage.Shade.dyadic P) (SummationFilter.unconditional Nat) → Coverage.Shade.LightSet P :=
+  _
+
+theorem Coverage.Shade.shade_often :
+  forall {P : Nat → Prop} (h : Not (Coverage.Shade.LightSet P)) (b : Nat → Real),
+  Summable b (SummationFilter.unconditional Nat) → (forall (M : Nat),
+  Exists (fun (k : Nat) => And (LE.le M k) (LT.lt (b k) (Coverage.Shade.dyadic P k)))) :=
+  _
+
+theorem Coverage.Shade.shade_count_root : Iff FirstMerge.AllReachOne Coverage.Shade.SparseJoins := _
+
+def Coverage.Shade.SparseJoins :
+  Prop :=
+  Exists
+    (fun (C : Real) =>
+    And (LT.lt (OfNat.ofNat 0) C)
+      (forall (k : Nat),
+      LE.le (Nat.cast (Coverage.Shade.hits Coverage.Shade.unjoined k))
+        (HMul.hMul C (HPow.hPow (HPow.hPow (OfNat.ofNat 2) Coverage.Shade.corePower) k))))
+
+theorem Coverage.Shade.tint_digits :
+  forall {α : Type 0} {f : Nat → α} {N : Nat},
+  Coverage.Shade.Steady f → Coverage.Shade.Twins f N → Coverage.Shade.Aligned (Coverage.Shade.row f) N :=
+  _
+
+theorem Coverage.Shade.tint_jump :
+  forall {α : Type 0} {N : Nat} {g : Nat → α} (h : Coverage.Shade.Rim g N) {j : Nat},
+  LT.lt N j → LE.le j (HMul.hMul (OfNat.ofNat 2) N) → Coverage.Shade.Switch g j → Exists
+    (fun (u : Nat) =>
+    And (LT.lt N u)
+      (And (LE.le u (HMul.hMul (OfNat.ofNat 2) N))
+        (And (Coverage.Shade.Switch g u)
+          (Or (Eq (HMul.hMul (OfNat.ofNat 2) j) (HMul.hMul (OfNat.ofNat 3) u))
+            (Eq (HMul.hMul (OfNat.ofNat 4) j) (HMul.hMul (OfNat.ofNat 3) u)))))) :=
+  _
+
+theorem Coverage.Shade.tint_flat :
+  forall {α : Type 0} {N : Nat} {g : Nat → α},
+  Coverage.Shade.Aligned g N → LT.lt (OfNat.ofNat 0) N → (forall (j : Nat),
+  LE.le N j → LT.lt j (HMul.hMul (OfNat.ofNat 6) N) → Eq (g j) (g N)) :=
+  _
+
+theorem Coverage.Shade.tint_base :
+  forall {α : Type 0} {f : Nat → α} {N : Nat},
+  Coverage.Shade.Steady f → Coverage.Shade.Twins f N → LT.lt (OfNat.ofNat 0) N → (forall (x : Nat),
+  LT.lt x (HMul.hMul (OfNat.ofNat 18) N) → Ne (HMod.hMod x (OfNat.ofNat 3)) (OfNat.ofNat 0) → Eq (f x)
+    (Coverage.Shade.row f N)) :=
+  _
+
+theorem Coverage.Shade.tint_band :
+  forall {α : Type 0} {f : Nat → α} {N : Nat},
+  Coverage.Shade.Steady f → Coverage.Shade.Twins f N → LT.lt (OfNat.ofNat 0) N → (forall (x : Nat),
+  LT.lt (OfNat.ofNat 0) x → LE.le x (HMul.hMul (OfNat.ofNat 12) N) → Eq (f x) (f (OfNat.ofNat 1))) :=
+  _
+
+theorem Coverage.Shade.tint_root : Iff FirstMerge.AllReachOne Coverage.Shade.TwinIntervals := _
+
+theorem Coverage.Shade.end_pin :
+  forall {f : Nat → Real},
+  Coverage.Shade.BackDensity → Coverage.Shade.Preserved f → Filter.Tendsto (Coverage.Shade.fullMean f) Filter.atTop
+      (nhds (OfNat.ofNat 0)) →
+  (forall (n : Nat),
+  LT.lt (OfNat.ofNat 0) n → Eq (f n) (OfNat.ofNat 0)) :=
+  _
+
+def Coverage.Shade.BackDensity :
+  Prop :=
+  forall (a : Nat),
+  LT.lt (OfNat.ofNat 0) a → Not (Dvd.dvd (OfNat.ofNat 3) a) → Exists
+    (fun (c : Real) =>
+    And (LT.lt (OfNat.ofNat 0) c)
+      (Exists
+        (fun (K : Nat) =>
+        forall (N : Nat),
+        LE.le K N → LE.le (HMul.hMul c (Nat.cast N))
+          (Nat.cast (Finset.card (Finset.filter (Coverage.Shade.lands a) (Finset.range N)))))))
+
+theorem Coverage.Shade.end_equal :
+  forall {f : Nat → Real},
+  Coverage.Shade.BackDensity → Coverage.Shade.Preserved f → Iff
+    (Coverage.Shade.Light (OfNat.ofNat 1) (Coverage.Shade.defect f))
+    (forall (n : Nat), LT.lt (OfNat.ofNat 0) n → Eq (f n) (f (OfNat.ofNat 1))) :=
+  _
+
+theorem Coverage.Shade.end_split_root (a._@._internal._hyg.0 : Coverage.Shade.BackDensity) :
+  Iff FirstMerge.AllReachOne (Coverage.Shade.HarmSet Coverage.Shade.splitAt) :=
+  _
+
+theorem Coverage.Shade.end_meet_root (a._@._internal._hyg.0 : Coverage.Shade.BackDensity) :
+  Iff FirstMerge.AllReachOne (Coverage.Shade.HarmSet Coverage.Shade.unjoined) :=
+  _
+
+theorem Coverage.Shade.ap_pick :
+  forall {f : Nat → Real} {d : Nat},
+  Coverage.Shade.Light (OfNat.ofNat 1) f → LT.lt (OfNat.ofNat 0) d → (forall (x : Nat),
+  Coverage.Shade.Light (OfNat.ofNat 1) (Coverage.Shade.strand f d x)) :=
+  _
+
+theorem Coverage.Shade.ap_stride :
+  forall {f : Nat → Real} {d x p : Nat},
+  LT.lt (OfNat.ofNat 0) p → Coverage.Shade.HPeriod (Coverage.Shade.strand f d x) p → Coverage.Shade.ApGood f
+    (HMul.hMul d p) x :=
+  _
+
+theorem Coverage.Shade.ap_move :
+  forall {f : Nat → Real} {d x y : Nat},
+  Coverage.Shade.ApGood f d x → Nat.ModEq d x y → Coverage.Shade.ApGood f d y :=
+  _
+
+theorem Coverage.Shade.ap_refine :
+  forall {f : Nat → Real} {d x k : Nat},
+  Coverage.Shade.ApGood f d x → LT.lt (OfNat.ofNat 0) k → (forall (j : Nat),
+  Coverage.Shade.ApGood f (HMul.hMul d k) (HAdd.hAdd x (HMul.hMul d j))) :=
+  _
+
+theorem Coverage.Shade.ap_even :
+  forall {f : Nat → Real} {d x : Nat},
+  Coverage.Shade.Preserved f → Coverage.Shade.ApGood f (HMul.hMul d (OfNat.ofNat 2)) x → And
+    (forall (y : Nat), Eq x (HMul.hMul (OfNat.ofNat 2) y) → Coverage.Shade.ApGood f d y)
+    (forall (y : Nat),
+    Eq x (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) y) (OfNat.ofNat 1)) → Coverage.Shade.ApGood f
+      (HMul.hMul (OfNat.ofNat 3) d) (HAdd.hAdd (HMul.hMul (OfNat.ofNat 3) y) (OfNat.ofNat 2))) :=
+  _
+
+theorem Coverage.Shade.ap_peel :
+  forall {f : Nat → Real} {d x : Nat},
+  Coverage.Shade.Preserved f → LT.lt (OfNat.ofNat 0) d → Coverage.Shade.ApGood f d x → Exists
+    (fun (q : Nat) => Exists (fun (y : Nat) => And (Odd q) (Coverage.Shade.ApGood f q y))) :=
+  _
+
+theorem Coverage.Shade.ap_half :
+  forall {f : Nat → Real} {d x y : Nat},
+  Coverage.Shade.Preserved f → Coverage.Shade.ApGood f d x → Nat.ModEq d x (HMul.hMul (OfNat.ofNat 2) y) →
+  Coverage.Shade.ApGood f d y :=
+  _
+
+theorem Coverage.Shade.ap_double :
+  forall {f : Nat → Real} {d x : Nat},
+  Coverage.Shade.Preserved f → Odd d → Coverage.Shade.ApGood f d x → (forall (k : Nat),
+  Coverage.Shade.ApGood f d (HMul.hMul (HPow.hPow (OfNat.ofNat 2) k) x)) :=
+  _
+
+theorem Coverage.Shade.ap_branches :
+  forall {f : Nat → Real} {d x : Nat},
+  Coverage.Shade.Preserved f → Odd d → Coverage.Shade.ApGood f d x → And
+    (Coverage.Shade.ApGood f (HMul.hMul (OfNat.ofNat 3) d) (HAdd.hAdd (HMul.hMul (OfNat.ofNat 3) x) (OfNat.ofNat 1)))
+    (Coverage.Shade.ApGood f (HMul.hMul (OfNat.ofNat 3) d) (HAdd.hAdd (HMul.hMul (OfNat.ofNat 3) x) (OfNat.ofNat 2))) :=
+  _
+
+theorem Coverage.Shade.ap_word :
+  forall {f : Nat → Real} {d x : Nat},
+  Coverage.Shade.Preserved f → Odd d → Coverage.Shade.ApGood f d x → (forall (r : Nat),
+  Coverage.Shade.ApGood f (HMul.hMul (HPow.hPow (OfNat.ofNat 3) (HAdd.hAdd r (OfNat.ofNat 1))) d)
+    (Coverage.Shade.guide r x)) :=
+  _
+
+theorem Coverage.Shade.ap_translate :
+  forall {r m : Nat},
+  Odd m → Nat.ModEq m (HPow.hPow (OfNat.ofNat 3) (HAdd.hAdd r (OfNat.ofNat 1))) (OfNat.ofNat 1) → (forall (k x :
+      Nat),
+  Nat.ModEq m (Coverage.Shade.along r k x) (HAdd.hAdd x k)) :=
+  _
+
+theorem Coverage.Shade.ap_base :
+  forall {f : Nat → Real} {x r k m : Nat},
+  Coverage.Shade.Preserved f → Odd m → Nat.ModEq m (HPow.hPow (OfNat.ofNat 3) (HAdd.hAdd r (OfNat.ofNat 1)))
+      (OfNat.ofNat 1) →
+  Coverage.Shade.ApGood f (HMul.hMul (HPow.hPow (OfNat.ofNat 3) k) m) x → Exists
+    (fun (e : Nat) =>
+    Exists
+      (fun (y : Nat) =>
+      And (LT.lt (OfNat.ofNat 0) e)
+        (And (Not (Dvd.dvd (OfNat.ofNat 3) y))
+          (And (Dvd.dvd m y) (Coverage.Shade.ApGood f (HMul.hMul (HPow.hPow (OfNat.ofNat 3) e) m) y))))) :=
+  _
+
+theorem Coverage.Shade.ap_order (k : Nat) :
+  Eq (orderOf (OfNat.ofNat 2)) (HMul.hMul (HPow.hPow (OfNat.ofNat 3) k) (OfNat.ofNat 2)) :=
+  _
+
+theorem Coverage.Shade.ap_spin :
+  forall {x y : Nat},
+  Not (Dvd.dvd (OfNat.ofNat 3) x) → Not (Dvd.dvd (OfNat.ofNat 3) y) → (forall (k : Nat),
+  Exists (fun (j : Nat) => Nat.ModEq (HPow.hPow (OfNat.ofNat 3) k) (HMul.hMul (HPow.hPow (OfNat.ofNat 2) j) x) y)) :=
+  _
+
+theorem Coverage.Shade.ap_fixed :
+  forall {r m : Nat},
+  Odd m → Nat.ModEq m (HPow.hPow (OfNat.ofNat 3) (HAdd.hAdd r (OfNat.ofNat 1))) (OfNat.ofNat 1) → (forall (e : Nat),
+  Exists
+    (fun (z : Nat) =>
+    And (Not (Dvd.dvd (OfNat.ofNat 3) z))
+      (And (Dvd.dvd m z)
+        (forall (i : Nat), Nat.ModEq (HPow.hPow (OfNat.ofNat 3) e) (Coverage.Shade.along r i z) z)))) :=
+  _
+
+theorem Coverage.Shade.ap_seed :
+  forall {f : Nat → Real} {x y k m : Nat},
+  Coverage.Shade.Preserved f → Odd m → Not (Dvd.dvd (OfNat.ofNat 3) m) → Not (Dvd.dvd (OfNat.ofNat 3) x) →
+  Dvd.dvd m x → Coverage.Shade.ApGood f (HMul.hMul (HPow.hPow (OfNat.ofNat 3) k) m) x → Not
+      (Dvd.dvd (OfNat.ofNat 3) y) →
+  Dvd.dvd m y → Coverage.Shade.ApGood f (HMul.hMul (HPow.hPow (OfNat.ofNat 3) k) m) y :=
+  _
+
+theorem Coverage.Shade.ap_fan :
+  forall {f : Nat → Real} {x r k m : Nat},
+  Coverage.Shade.Preserved f → Odd m → Not (Dvd.dvd (OfNat.ofNat 3) m) → Nat.ModEq m
+      (HPow.hPow (OfNat.ofNat 3) (HAdd.hAdd r (OfNat.ofNat 1))) (OfNat.ofNat 1) →
+  Not (Dvd.dvd (OfNat.ofNat 3) x) → Dvd.dvd m x → Coverage.Shade.ApGood f
+      (HMul.hMul (HPow.hPow (OfNat.ofNat 3) k) m) x →
+  Coverage.Shade.AllUnits f
+    (HMul.hMul (HPow.hPow (OfNat.ofNat 3) (HAdd.hAdd (HMul.hMul (HAdd.hAdd r (OfNat.ofNat 1)) m) k)) m) :=
+  _
+
+theorem Coverage.Shade.ap_cover :
+  forall {f : Nat → Real} {d x : Nat},
+  Coverage.Shade.Preserved f → Odd d → Coverage.Shade.ApGood f d x → Exists
+    (fun (p : Nat) => And (Odd p) (Coverage.Shade.AllUnits f (HMul.hMul (OfNat.ofNat 3) p))) :=
+  _
+
+theorem Coverage.Shade.ap_units :
+  forall {f : Nat → Real} {p : Nat},
+  Coverage.Shade.Preserved f → LT.lt (OfNat.ofNat 0) p → Coverage.Shade.AllUnits f (HMul.hMul (OfNat.ofNat 3) p) →
+  Coverage.Shade.HPeriod (Coverage.Shade.oddRow f) p :=
+  _
+
+theorem Coverage.Shade.ap_seven :
+  forall {f : Nat → Real},
+  Coverage.Shade.Preserved f → (forall (n : Nat),
+  Eq (Coverage.Shade.oddRow f (HAdd.hAdd (HMul.hMul (OfNat.ofNat 64) n) (OfNat.ofNat 24)))
+    (Coverage.Shade.oddRow f
+      (HAdd.hAdd (HAdd.hAdd (HMul.hMul (OfNat.ofNat 64) n) (OfNat.ofNat 24)) (OfNat.ofNat 1)))) :=
+  _
+
+theorem Coverage.Shade.ap_pair :
+  forall {f : Nat → Real} {d x p : Nat},
+  Coverage.Shade.HPeriod f p → Nat.Coprime p d → LT.lt x d → (forall (i : Nat),
+    Eq (f (HAdd.hAdd (HMul.hMul d i) x)) (f (HAdd.hAdd (HAdd.hAdd (HMul.hMul d i) x) (OfNat.ofNat 1)))) →
+  Coverage.Shade.HPeriod f (OfNat.ofNat 1) :=
+  _
+
+theorem Coverage.Shade.ap_patch :
+  forall {f : Nat → Real} {p : Nat},
+  Coverage.Shade.Preserved f → Odd p → Coverage.Shade.HPeriod (Coverage.Shade.oddRow f) p → Coverage.Shade.HPeriod
+    (Coverage.Shade.oddRow f) (OfNat.ofNat 1) :=
+  _
+
+theorem Coverage.Shade.ap_twist :
+  forall {f : Nat → Real},
+  Coverage.Shade.Preserved f → Coverage.Shade.HPeriod (Coverage.Shade.oddRow f) (OfNat.ofNat 1) →
+  Coverage.Shade.Light (OfNat.ofNat 1) (Coverage.Shade.defect f) :=
+  _
+
+theorem Coverage.Shade.ap_shift :
+  forall {f : Nat → Real} (k : Nat),
+  Iff (Coverage.Shade.Light (OfNat.ofNat 1) (fun (n : Nat) => f (HAdd.hAdd n k)))
+    (Coverage.Shade.Light (OfNat.ofNat 1) f) :=
+  _
+
+def Coverage.Shade.late (d x
+    x._@.Init.Data.Nat.Basic.3525184520._hygCtx.20.Init.Data.Nat.Basic.3525184520._hygCtx._hyg.47 n
+    a._@._internal._hyg.0 :
+    Nat) :
+  Prop :=
+  Not
+    (Exists
+      (fun (i : Nat) =>
+      And (Membership.mem (Finset.range (HAdd.hAdd n (OfNat.ofNat 1))) i)
+        (Exists
+          (fun (j : Nat) =>
+          And (Membership.mem (Finset.range (HAdd.hAdd n (OfNat.ofNat 1))) j)
+            (Eq (Collatz.orbit Collatz.T i (HAdd.hAdd (HMul.hMul d a._@._internal._hyg.0) x))
+              (Collatz.orbit Collatz.T j
+                (HAdd.hAdd
+                  (HMul.hMul d
+                    (HAdd.hAdd a._@._internal._hyg.0
+                      x._@.Init.Data.Nat.Basic.3525184520._hygCtx.20.Init.Data.Nat.Basic.3525184520._hygCtx._hyg.47))
+                  x)))))))
+
+theorem Coverage.Shade.late_mono :
+  forall {d x p c v n : Nat}, LE.le c v → Coverage.Shade.late d x p v n → Coverage.Shade.late d x p c n :=
+  _
+
+theorem Coverage.Shade.ap_clock (h : FirstMerge.AllReachOne) (d x p N : Nat) :
+  Exists
+    (fun (c : Nat) =>
+    forall (n : Nat),
+    LT.lt n N → LT.lt (OfNat.ofNat 0) (HAdd.hAdd (HMul.hMul d n) x) → Not (Coverage.Shade.late d x p c n)) :=
+  _
+
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+

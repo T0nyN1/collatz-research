@@ -1,0 +1,25 @@
+table              : ../weight_table_mod177147.txt
+parameters         : k=11 M=177147 N=531441 s0=21/25 s*=4203/5000 A=558643 B=1405777 R=1000484 D=1000000 W=2^32
+size (bytes)       : 2398612
+sha256             : bc36367e33047a10f9c32bdc3de4d1df1c4753ecbdc2f5ef55eebcedccf3ca7e
+sha256 expected    : bc36367e33047a10f9c32bdc3de4d1df1c4753ecbdc2f5ef55eebcedccf3ca7e -> MATCH
+format (C0)        : OK
+C1 zero pattern    : violations=0 first=[]
+C2 bound           : violations=0 first=[]
+   max entry       : 4294967295 at y=[54674] ; min nonzero 24635553 ; w(1)=159028093 w(2)=284806544 w(M-1)=3174371271
+C3 A/D <= 2^-s0    : True (largest admissible A = 558643)
+C3 B/D <= 1.5^s0   : True (largest admissible B = 1405777)
+C4 main, 0<=y<N    : violations=0 first=[]
+C4 via lifts (mod M): violating residues=0
+C4 direct 0<=y<3N  : violations=0
+periodicity check  : 0 mismatches in 200000 random y in [N, 1e15)
+tightest C4        : y=57670 (y mod M=57670, y mod 3=1); all minimisers y=[57670, 234817, 411964]
+   w_y=27961274 rhs=27974827531985 slack rhs-R*w_y=20275369
+   exact growth    : 5594965506397/5592254800000 = 1.0004847251232186344585014259364576878721620481241
+   largest integer R satisfying C4 = 1000484 ; failures with R+1 = 275564
+C5 R > D           : True
+C5 R/D > 2^(s*-s0) : True (s*-s0 = 3/5000)
+info: sup exponent s0+log2(R/D)          = 0.840698095474
+info: sup exponent s0+log2(exact growth) = 0.840699141100
+info: growth with unrounded constants    = 1.000485270237 at y=160541 -> exponent 0.840699927152
+RESULT             : PASS

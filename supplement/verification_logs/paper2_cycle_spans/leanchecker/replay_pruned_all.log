@@ -1,0 +1,8 @@
+# estimate before start (18:25Z): 9-15 min (T289All took 690 s with the Mazur port; this closure has none)
+# replay start 2026-12-28T18:24:22Z
+# command: (cd <project>/Publication_Review/11_cycle_lean/work/pruned_all && nice -n 19 <elan>/toolchains/leanprover--lean4---v4.36.0/bin/leanchecker --fresh PublicRecord)
+# LEAN_PATH=<project>/Publication_Review/11_cycle_lean/work/build_pa/lib:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/mathlib/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/batteries/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/Qq/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/aesop/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/proofwidgets/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/importGraph/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/LeanSearchClient/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/plausible/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/Cli/.lake/build/lib/lean:<elan>/toolchains/leanprover--lean4---v4.36.0/lib/lean
+real 621.24
+user 597.95
+sys 11.57
+# replay end 2026-12-28T18:34:43Z rc=0

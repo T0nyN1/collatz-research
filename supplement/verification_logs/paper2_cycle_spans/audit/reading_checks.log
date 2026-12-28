@@ -1,0 +1,6 @@
+# start 2026-12-28T16:24:35Z  file=<project>/Publication_Review/11_cycle_lean/work/audit/ReadingChecks.lean  sha256=376c122a67dcd101c1a509481d67d6c3be65c68bc9480aabd20a9b4ce6b78ed5
+# LEAN_PATH=<project>/Publication_Review/11_cycle_lean/work/build/lib:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/mathlib/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/batteries/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/Qq/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/aesop/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/proofwidgets/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/importGraph/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/LeanSearchClient/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/plausible/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/Cli/.lake/build/lib/lean:<elan>/toolchains/leanprover--lean4---v4.36.0/lib/lean
+real 2.76
+user 1.42
+sys 1.32
+# end 2026-12-28T16:24:38Z rc=0

@@ -1,0 +1,15 @@
+# supplementary grep over 1131 sources (union closure) 2026-12-28T16:03:03Z
+## notation/infix/prefix/postfix
+## set_option counts
+  22 set_option autoImplicit
+   1 set_option backward.isDefEq.respectTransparency
+  40 set_option exponentiation.threshold
+  59 set_option maxHeartbeats
+  45 set_option maxRecDepth
+## instance declarations outside Predecessors
+./Coverage/ForkNet.lean:51:instance (r : ForkRow) : Decidable r.valid := by unfold ForkRow.valid; infer_instance
+./Coverage/TrioStackRow.lean:13:instance (j s p b z : ℕ) : Decidable (StackRow j s p b z) := by
+./Coverage/Words.lean:27:instance (w : Word) (y : ℕ) : Decidable (Legal w y) := by
+./Coverage/TrioPeakRow.lean:56:instance (p q : PeakPort) (t c : ℕ) : Decidable (PeakRow p q t c) := by
+./Coverage/TrioStackRows.lean:13:instance (j s p b z : ℕ) : Decidable (StackCode j s p b z) := by
+./Coverage/SpanBasis.lean:14:instance (D e : ℕ) (c : ℤ) : Decidable (SpanAtom D e c) := by

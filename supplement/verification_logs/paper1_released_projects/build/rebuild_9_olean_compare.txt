@@ -1,0 +1,9 @@
+IDENTICAL_OLEAN Coverage.AffineTotal
+IDENTICAL_OLEAN Coverage.ClockPush
+IDENTICAL_OLEAN Coverage.ClockSafe
+IDENTICAL_OLEAN Coverage.ClockSum
+IDENTICAL_OLEAN Coverage.ClockTariff
+IDENTICAL_OLEAN Coverage.SpanHarm
+IDENTICAL_OLEAN Coverage.SpanSparse
+IDENTICAL_OLEAN Coverage.StopSeed
+IDENTICAL_OLEAN Coverage.Transfer

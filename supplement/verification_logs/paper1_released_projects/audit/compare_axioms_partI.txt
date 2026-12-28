@@ -1,0 +1,4 @@
+declarations 95; mismatches 0
+  axioms Classical.choice+Quot.sound+propext: 89
+  axioms Quot.sound+propext: 4
+  axioms propext: 2

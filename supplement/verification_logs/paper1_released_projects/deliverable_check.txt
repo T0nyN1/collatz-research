@@ -1,0 +1,7 @@
+T307 deliverable check 2026-12-28T20:16:37Z
+paper1_adjacent_orbits_public: 123 .lean files; SHA256SUMS 129 entries; shasum -c: 0 failures
+paper1B_finite_clocks_public: 208 .lean files; SHA256SUMS 214 entries; shasum -c: 0 failures
+case-insensitive grep (mazur|erdos1135|erdos|FormalConjectures|predecessor|BackDense|RIGHTS|NOTICE) in both projects: 0 files
+Predecessors/ directories: 0; BackDense.lean files: 0
+local absolute paths or the user name anywhere in the release: 0 files
+olean/.lake in release: 0

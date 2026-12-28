@@ -1,0 +1,78 @@
+% Supplementary material to the technical report (second revision).
+% This file contains the statement on gaps between powers of 2 and 3 that was
+% Proposition C.2 of Appendix C in the previous version, together with its proof
+% and the remark deducing it from Ellison's theorem, moved here unchanged in
+% substance because no result of the report uses it.  References of the form
+% "Corollary C.9 of the report" refer to the numbering of the second revision
+% (main.pdf); Q = 432*5529600 = 2388787200 and L(n) are as in Appendix C there.
+% Its Lean form is the declaration Coverage.Sep.gap of the formalization.
+\documentclass[11pt]{amsart}
+\usepackage{amssymb}
+\newtheorem*{proposition}{Proposition}
+\newtheorem*{remark}{Remark}
+\begin{document}
+\title{Supplement: a gap statement for powers of $2$ and $3$}
+\maketitle
+
+\begin{proposition}[S.1]
+Let $u\ge 0$ and $v\ge 13$ be integers with $3^v<2^u$. Then $3^v+2^v\le 2^u$.
+\end{proposition}
+
+The lower bound $13$ in Proposition~S.1 is not optimal: below $13$
+the statement fails exactly for $v\in\{1,3,5\}$ (for instance $3<4$ but
+$3+2>4$), and it holds for $v=2,4$ and for all $6\le v\le 12$.
+
+
+
+Here $L(n)$ and $Q=432\cdot5529600$ are as in Appendix~C of the report, which also
+contains Proposition~C.6 and Corollary~C.9 used below.
+
+\section*{Proof}
+
+Let $v\ge 13$ and $3^v<2^u$; then $u>v$. Suppose, for a contradiction, that
+$2^u<3^v+2^v$.
+
+\emph{Case $u\ge 2v$.} For $v\ge 2$ we have $3^v+2^v\le 4^v$ (true for $v=2$,
+and $4^{v+1}\ge 4\cdot 3^v+4\cdot 2^v\ge 3^{v+1}+2^{v+1}$), so
+$3^v+2^v\le 4^v\le 2^u$, a contradiction.
+
+\emph{Case $13\le v<2580$.} Let $g$ be the integer with $2^g\le 3^v<2^{g+1}$.
+Exact integer arithmetic shows $3^v+2^v\le 2^{g+1}$ for every $v$ in this range.
+Since $2^g\le 3^v<2^u$, we have $u\ge g+1$, so $3^v+2^v\le 2^u$, a contradiction.
+
+\emph{Case $v\ge 2580$ and $u<2v$.} Here $v<u<2v$, and
+$0<\delta=\log(2^u/3^v)\le 2^u/3^v-1<(2/3)^v$. Define $n_0=43$ and
+$n_{i+1}=6n_i+1$. Starting from $L(1)=1=432^0$ and applying
+Corollary~C.9 of the report along $0\mapsto 1\mapsto 7\mapsto 43$, we get
+$L(5n_i+1)\le 432^{n_i}$ for all $i$, and every $n_i$ is odd. Since
+$60n_0=2580$ and $60n_{i+1}=60(6n_i+1)$, there is an $i$ with
+$60n\le v<60(6n+1)$ for $n=n_i$. Proposition~C.6 of the report (case
+$\delta\ge 0$) and $L(5n)\le L(5n+1)\le 432^n$ give
+\[
+  1\le 432^n\bigl(v\,576^{-n}+5529600^{\,n}\delta\bigr)
+   < v\,(3/4)^n+Q^n(2/3)^{v}.
+\]
+First, $v\le 360n+59$ gives $2v\le 840n$, and $840n\,3^n<4^n$ for $n\ge 43$
+(verified at $n=43$, where $4^{43}/(840\cdot 43\cdot 3^{43})>6.5$, and
+propagated by $3\cdot 840(n+1)\le 4\cdot 840n$ for $n\ge 3$); hence
+$v(3/4)^n<\frac12$. Second, $v\ge 60n$ gives
+$Q^n(2/3)^v\le\bigl(Q(2/3)^{60}\bigr)^n\le Q(2/3)^{60}<\frac12$, where the last
+inequality, i.e.\ $2^{61}Q<3^{60}$, was verified by exact integer arithmetic
+($Q(2/3)^{60}\approx 0.065$). The right-hand side is therefore less than $1$, a
+contradiction. \qed
+
+
+
+
+\begin{remark}
+Proposition~S.1 can also be deduced from a result of Ellison (Ellison, W. J.,
+\emph{On a theorem of S. Sivasankaranarayana Pillai}, S\'eminaire de Th\'eorie des
+Nombres de Bordeaux 1970--1971): $|2^x-3^y|>2^xe^{-x/10}$ for all positive integers
+$x,y$ with $x\notin\{1,\dots,11,13,14,16,19,27\}$. Indeed, if $v\ge 13$ and
+$3^v<2^u$ then $u\ge 21$; for $u\ne 27$ Ellison's bound gives
+$2^u-3^v>2^ue^{-u/10}\ge 2^v$, because $u>v\log 3/\log 2$ implies
+$u(\log 2-\tfrac1{10})\ge v\log 2$; for $u=27$ one has $v\le 17$ and
+$2^{27}-3^{v}\ge 2^{27}-3^{17}=5077565>2^{17}$.
+\end{remark}
+
+\end{document}

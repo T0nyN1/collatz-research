@@ -1,0 +1,44 @@
+# T289 deliverable check (byte comparison with work/src_full = byte-identical copies of the snapshot/upstream)
+minimal_cycle_span: wrappers 3; byte-identical 162; import-only changes 17; non-import diff lines 0; forbidden files []; forbidden dirs []
+  changed: Coverage/AffineSlope.lean
+  changed: Coverage/After.lean
+  changed: Coverage/ArcBrackets.lean
+  changed: Coverage/ArcLog.lean
+  changed: Coverage/Fiber.lean
+  changed: Coverage/Forward.lean
+  changed: Coverage/Layer.lean
+  changed: Coverage/MarkEscape.lean
+  changed: Coverage/MarkFare.lean
+  changed: Coverage/MarkScale.lean
+  changed: Coverage/MarkStart.lean
+  changed: Coverage/Relative.lean
+  changed: Coverage/ScoreBound.lean
+  changed: Coverage/SidColumn.lean
+  changed: Coverage/Transfer.lean
+  changed: FirstMerge/Branch.lean
+  changed: FirstMerge/Score.lean
+  shasum -c: rc=0, OK lines=188
+minimal_public_record: wrappers 14; byte-identical 574; import-only changes 22; non-import diff lines 0; forbidden files []; forbidden dirs []
+  changed: Coverage/AffineSlope.lean
+  changed: Coverage/After.lean
+  changed: Coverage/ArcBrackets.lean
+  changed: Coverage/ArcLog.lean
+  changed: Coverage/ElevenCap.lean
+  changed: Coverage/Fiber.lean
+  changed: Coverage/Forward.lean
+  changed: Coverage/FourthRank.lean
+  changed: Coverage/Layer.lean
+  changed: Coverage/MarkEscape.lean
+  changed: Coverage/MarkFare.lean
+  changed: Coverage/MarkScale.lean
+  changed: Coverage/MarkStart.lean
+  changed: Coverage/Relative.lean
+  changed: Coverage/ScoreBound.lean
+  changed: Coverage/SidColumn.lean
+  changed: Coverage/Transfer.lean
+  changed: Coverage/TrioFlowAdjGain.lean
+  changed: Coverage/TrioFlowDelay.lean
+  changed: Coverage/TrioStackRows.lean
+  changed: FirstMerge/Branch.lean
+  changed: FirstMerge/Score.lean
+  shasum -c: rc=0, OK lines=616

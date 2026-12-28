@@ -1,0 +1,19 @@
+pruned constants: 2751; also in original: 2748; only in pruned: 3
+type hash differs: 4; same type, value hash differs: 6; module differs: 0
+ONLY_PRUNED Coverage.Direct.sid_column_of._proof_1_1 Coverage.SidColumn thm 645300974 133677167
+ONLY_PRUNED Coverage.Direct.sid_column_of._proof_1_2 Coverage.SidColumn thm 203908997 426203268
+ONLY_PRUNED Coverage.Pay.travel._proof_1_5 Coverage.Transfer thm 2368750495 2741882627
+TYPE_DIFF Coverage.Direct.sid_column_of._proof_1_3 Coverage.SidColumn thm 645300974 133677167 | Coverage.SidColumn thm 2780925213 2106215992
+TYPE_DIFF Coverage.Direct.sid_column_of._proof_1_4 Coverage.SidColumn thm 203908997 426203268 | Coverage.SidColumn thm 2646473266 2573109690
+TYPE_DIFF Coverage.Direct.sid_column_of._proof_1_5 Coverage.SidColumn thm 2780925213 2106215992 | Coverage.SidColumn thm 253554950 3310897367
+TYPE_DIFF Coverage.Direct.sid_column_of._proof_1_6 Coverage.SidColumn thm 2646473266 2573109690 | Coverage.SidColumn thm 1401630282 2675292255
+VALUE_DIFF Coverage.Direct.sid_between Coverage.SidGuard thm
+VALUE_DIFF Coverage.Direct.sid_column_of Coverage.SidColumn thm
+VALUE_DIFF Coverage.Direct.vale_cubic Coverage.ValeShape thm
+VALUE_DIFF Coverage.Direct.vale_shape Coverage.ValeShape thm
+VALUE_DIFF Coverage.Direct.vale_sign_of Coverage.ValeSign thm
+VALUE_DIFF Coverage.Pay.travel Coverage.Transfer thm
+original constants in shared modules but missing in pruned: 3
+ONLY_ORIGINAL Coverage.Direct.sid_column_of._proof_1_8 Coverage.SidColumn thm 253554950 3310897367
+ONLY_ORIGINAL Coverage.Direct.sid_column_of._proof_1_9 Coverage.SidColumn thm 1401630282 2675292255
+ONLY_ORIGINAL Coverage.Pay.travel._proof_1_7 Coverage.Transfer thm 2368750495 2741882627

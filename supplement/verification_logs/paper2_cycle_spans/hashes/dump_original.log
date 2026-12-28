@@ -1,0 +1,7 @@
+# start 2026-12-28T17:27:35Z  file=<project>/Publication_Review/11_cycle_lean/work/audit/DumpOriginal.lean  sha256=9ed5aeae6e84638964a5401715eaef5bdaf9ce43de83d4520ccd7fcf2cbe0a8d
+# LEAN_PATH=<project>/Publication_Review/11_cycle_lean/work/build_audit/lib:<project>/Publication_Review/11_cycle_lean/work/build/lib:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/mathlib/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/batteries/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/Qq/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/aesop/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/proofwidgets/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/importGraph/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/LeanSearchClient/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/plausible/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/Cli/.lake/build/lib/lean:<elan>/toolchains/leanprover--lean4---v4.36.0/lib/lean
+T289DUMP wrote 10055 constants to <project>/Publication_Review/11_cycle_lean/logs/hashes/original_T289All.tsv
+real 7.78
+user 2.91
+sys 2.16
+# end 2026-12-28T17:27:43Z rc=0

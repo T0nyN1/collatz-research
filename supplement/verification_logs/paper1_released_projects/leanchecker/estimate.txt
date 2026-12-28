@@ -1,0 +1,1 @@
+estimate (from T289 runs of 509-690 s, dominated by the Mathlib replay): leanchecker --fresh ~9-12 min per project; nanoda export+check ~4-6 min per project; all below 30 min

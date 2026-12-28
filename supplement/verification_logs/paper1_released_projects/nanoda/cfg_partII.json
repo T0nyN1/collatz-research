@@ -1,0 +1,27 @@
+{
+ "use_stdin": false,
+ "permitted_axioms": [
+  "propext",
+  "Classical.choice",
+  "Quot.sound"
+ ],
+ "unpermitted_axiom_hard_error": false,
+ "nat_extension": true,
+ "string_extension": true,
+ "print_success_message": true,
+ "export_file_path": "<SCRATCH>/nanoda/partII.ndjson",
+ "pp_declars": [
+  "Coverage.Shade.affine_wide",
+  "Coverage.Shade.affine_lower",
+  "Coverage.Shade.ahead_lower",
+  "Coverage.Shade.span_count",
+  "Coverage.Shade.span_lower",
+  "Coverage.Shade.span_sparse",
+  "Coverage.Shade.span_harm",
+  "Coverage.Shade.span_necessary",
+  "Coverage.Shade.clock_peel",
+  "Coverage.Sep.measure"
+ ],
+ "pp_to_stdout": false,
+ "pp_output_path": "<SCRATCH>/nanoda/statements_pp_partII.txt"
+}

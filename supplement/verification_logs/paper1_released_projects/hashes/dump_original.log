@@ -1,0 +1,13 @@
+# start 2026-12-28T19:54:28Z  file=<SCRATCH>/audit/DumpOriginal.lean  sha256=db47f7eee6876ba9f1f11ab3c16b9ce80fce3ce7a57a62035492432edd8b27a0
+# LEAN_PATH=<REVIEW>/03_lean_verification/work/build_p1b/lib:<MATHLIB_PACKAGES>/mathlib/.lake/build/lib/lean:<MATHLIB_PACKAGES>/batteries/.lake/build/lib/lean:<MATHLIB_PACKAGES>/Qq/.lake/build/lib/lean:<MATHLIB_PACKAGES>/aesop/.lake/build/lib/lean:<MATHLIB_PACKAGES>/proofwidgets/.lake/build/lib/lean:<MATHLIB_PACKAGES>/importGraph/.lake/build/lib/lean:<MATHLIB_PACKAGES>/LeanSearchClient/.lake/build/lib/lean:<MATHLIB_PACKAGES>/plausible/.lake/build/lib/lean:<MATHLIB_PACKAGES>/Cli/.lake/build/lib/lean:<LEAN_TOOLCHAIN>/lib/lean
+<SCRATCH>/audit/DumpOriginal.lean:157:102: warning: `Lean.levelZero` has been deprecated: Use `Lean.Level.zero` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.levelZero` to `Level.zero x`).
+
+Hint: Replace the deprecated name:
+  l̵e̵v̵e̵l̵Z̵e̵r̵o̵L̲e̲v̲e̲l̲.̲z̲e̲r̲o̲
+T307DUMP wrote 2651 constants to dump_original.tsv
+real 7.52
+user 3.18
+sys 2.06
+# end 2026-12-28T19:54:35Z rc=0

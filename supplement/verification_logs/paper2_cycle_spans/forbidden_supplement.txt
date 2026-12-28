@@ -1,0 +1,36 @@
+# supplementary grep over 694 sources 2026-12-28T15:44:41Z (BSD grep)
+## notation/infix/prefix/postfix declarations
+## set_option counts
+  12 set_option autoImplicit
+   1 set_option backward.isDefEq.respectTransparency
+  13 set_option exponentiation.threshold
+  38 set_option maxHeartbeats
+  18 set_option maxRecDepth
+## instance declarations
+./Coverage/Words.lean:27:instance (w : Word) (y : ℕ) : Decidable (Legal w y) := by
+./Predecessors/Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricTerminalDepthShiftMarkedLoss.lean:14: [source line omitted: file of the port of Mazur's formalization, not redistributed]
+./Predecessors/Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricBoundedOvershootPhysicalIncidence.lean:132: [source line omitted: file of the port of Mazur's formalization, not redistributed]
+./Predecessors/Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootSideUniformFloorUnitChildState.lean:75: [source line omitted: file of the port of Mazur's formalization, not redistributed]
+./Predecessors/Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootSideBoundedOvershootPhysicalIncidence.lean:67: [source line omitted: file of the port of Mazur's formalization, not redistributed]
+./Predecessors/Erdos1135/Tao/Probability/Truncation.lean:20: [source line omitted: file of the port of Mazur's formalization, not redistributed]
+./Predecessors/Erdos1135/Tao/Probability/Truncation.lean:30: [source line omitted: file of the port of Mazur's formalization, not redistributed]
+./Predecessors/Erdos1135/Tao/Renewal/Lemma79R3Pointwise.lean:15: [source line omitted: file of the port of Mazur's formalization, not redistributed]
+./Predecessors/Erdos1135/Tao/Renewal/QEndpointFreshCount.lean:57: [source line omitted: file of the port of Mazur's formalization, not redistributed]
+./Predecessors/Erdos1135/Tao/Renewal/Lemma79CutoffStatistic.lean:14: [source line omitted: file of the port of Mazur's formalization, not redistributed]
+./Predecessors/Erdos1135/Tao/Renewal/QEndpointFreshCloseout.lean:15: [source line omitted: file of the port of Mazur's formalization, not redistributed]
+./Predecessors/Erdos1135/Tao/Renewal/Lemma79Case3EventAdapter.lean:13: [source line omitted: file of the port of Mazur's formalization, not redistributed]
+./Predecessors/Erdos1135/Tao/Renewal/Lemma79Restart.lean:13: [source line omitted: file of the port of Mazur's formalization, not redistributed]
+./Predecessors/Erdos1135/Tao/Renewal/Lemma79FirstEntryCount.lean:14: [source line omitted: file of the port of Mazur's formalization, not redistributed]
+./Predecessors/Erdos1135/Tao/Renewal/Lemma79InclusiveTrace.lean:14: [source line omitted: file of the port of Mazur's formalization, not redistributed]
+./Predecessors/Erdos1135/Tao/Renewal/QEndpointFreshSurvival.lean:20: [source line omitted: file of the port of Mazur's formalization, not redistributed]
+./Predecessors/Erdos1135/Tao/Renewal/HoldPoint.lean:20: [source line omitted: file of the port of Mazur's formalization, not redistributed]
+./Predecessors/Erdos1135/Tao/Renewal/QEndpointFreshPriorityPartition.lean:12: [source line omitted: file of the port of Mazur's formalization, not redistributed]
+./Predecessors/Erdos1135/Tao/Renewal/Lemma77PascalComposition.lean:183: [source line omitted: file of the port of Mazur's formalization, not redistributed]
+./Predecessors/Erdos1135/Tao/Renewal/Lemma77PascalComposition.lean:188: [source line omitted: file of the port of Mazur's formalization, not redistributed]
+./Predecessors/Erdos1135/Tao/Renewal/Lemma77PascalComposition.lean:388: [source line omitted: file of the port of Mazur's formalization, not redistributed]
+./Predecessors/Erdos1135/Tao/Renewal/Lemma77PascalComposition.lean:432: [source line omitted: file of the port of Mazur's formalization, not redistributed]
+./Predecessors/Erdos1135/Tao/Renewal/Lemma79R2Pointwise.lean:13: [source line omitted: file of the port of Mazur's formalization, not redistributed]
+## type_of% count
+     416
+## decide count
+     421

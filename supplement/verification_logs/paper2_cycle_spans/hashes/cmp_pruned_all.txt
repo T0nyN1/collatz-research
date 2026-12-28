@@ -1,0 +1,27 @@
+pruned constants: 8689; also in original: 8685; only in pruned: 4
+type hash differs: 5; same type, value hash differs: 11; module differs: 0
+ONLY_PRUNED Coverage.CoprimeAttack.Fourth.four_data_of._proof_1_5 Coverage.FourthRank thm 2560133886 2100173406
+ONLY_PRUNED Coverage.Direct.sid_column_of._proof_1_1 Coverage.SidColumn thm 645300974 133677167
+ONLY_PRUNED Coverage.Direct.sid_column_of._proof_1_2 Coverage.SidColumn thm 203908997 426203268
+ONLY_PRUNED Coverage.Pay.travel._proof_1_5 Coverage.Transfer thm 2368750495 2741882627
+TYPE_DIFF Coverage.CoprimeAttack.Fourth.four_data_of._proof_1_6 Coverage.FourthRank thm 2560133886 2100173406 | Coverage.FourthRank thm 198149757 2436312468
+TYPE_DIFF Coverage.Direct.sid_column_of._proof_1_3 Coverage.SidColumn thm 645300974 133677167 | Coverage.SidColumn thm 2780925213 2106215992
+TYPE_DIFF Coverage.Direct.sid_column_of._proof_1_4 Coverage.SidColumn thm 203908997 426203268 | Coverage.SidColumn thm 2646473266 2573109690
+TYPE_DIFF Coverage.Direct.sid_column_of._proof_1_5 Coverage.SidColumn thm 2780925213 2106215992 | Coverage.SidColumn thm 253554950 3310897367
+TYPE_DIFF Coverage.Direct.sid_column_of._proof_1_6 Coverage.SidColumn thm 2646473266 2573109690 | Coverage.SidColumn thm 1401630282 2675292255
+VALUE_DIFF Coverage.CoprimeAttack.Fourth.choose_stage Coverage.FourthPowerScale thm
+VALUE_DIFF Coverage.CoprimeAttack.Fourth.four_data_of Coverage.FourthRank thm
+VALUE_DIFF Coverage.CoprimeAttack.Trio.trio_cubic Coverage.TrioShape thm
+VALUE_DIFF Coverage.Direct.eleven_short_of Coverage.ElevenShort thm
+VALUE_DIFF Coverage.Direct.sid_between Coverage.SidGuard thm
+VALUE_DIFF Coverage.Direct.sid_column_of Coverage.SidColumn thm
+VALUE_DIFF Coverage.Direct.vale_cubic Coverage.ValeShape thm
+VALUE_DIFF Coverage.Direct.vale_shape Coverage.ValeShape thm
+VALUE_DIFF Coverage.Direct.vale_sign_of Coverage.ValeSign thm
+VALUE_DIFF Coverage.Pay.travel Coverage.Transfer thm
+VALUE_DIFF Coverage.RayAttack.Large.impossible Coverage.TrioParams thm
+original constants in shared modules but missing in pruned: 4
+ONLY_ORIGINAL Coverage.CoprimeAttack.Fourth.four_data_of._proof_1_7 Coverage.FourthRank thm 198149757 2436312468
+ONLY_ORIGINAL Coverage.Direct.sid_column_of._proof_1_8 Coverage.SidColumn thm 253554950 3310897367
+ONLY_ORIGINAL Coverage.Direct.sid_column_of._proof_1_9 Coverage.SidColumn thm 1401630282 2675292255
+ONLY_ORIGINAL Coverage.Pay.travel._proof_1_7 Coverage.Transfer thm 2368750495 2741882627

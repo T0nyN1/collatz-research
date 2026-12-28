@@ -1,0 +1,22 @@
+# start 2026-12-28T16:24:08Z  file=<project>/Publication_Review/11_cycle_lean/work/audit/ReadingChecks.lean  sha256=2ea55ee1c45a3c116381deea7a3b40daf6000f1a4c35c8a43573bfc6da1c9770
+# LEAN_PATH=<project>/Publication_Review/11_cycle_lean/work/build/lib:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/mathlib/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/batteries/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/Qq/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/aesop/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/proofwidgets/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/importGraph/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/LeanSearchClient/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/plausible/.lake/build/lib/lean:<project>/Claude Formal Verification v3/LeanProject/.lake/packages/Cli/.lake/build/lib/lean:<elan>/toolchains/leanprover--lean4---v4.36.0/lib/lean
+<project>/Publication_Review/11_cycle_lean/work/audit/ReadingChecks.lean:17:53: error: failed to synthesize
+  Decidable (Coverage.Direct.ArcWidePair 1 2 1 16)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<project>/Publication_Review/11_cycle_lean/work/audit/ReadingChecks.lean:19:54: error: failed to synthesize
+  Decidable ¬Coverage.Direct.ArcWidePair 1 2 1 1
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<project>/Publication_Review/11_cycle_lean/work/audit/ReadingChecks.lean:21:84: error: failed to synthesize
+  Decidable (Coverage.Direct.SidNarrow 1 2 1 ∧ Coverage.Direct.CrossNarrow 1 2 1)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<project>/Publication_Review/11_cycle_lean/work/audit/ReadingChecks.lean:23:50: error: failed to synthesize
+  Decidable ¬Coverage.Direct.CrossPair 1 2 1
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+real 2.79
+user 1.43
+sys 1.34
+# end 2026-12-28T16:24:11Z rc=1

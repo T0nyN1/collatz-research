@@ -1,0 +1,2 @@
+declarations 10; mismatches 0
+  axioms Classical.choice+Quot.sound+propext: 10

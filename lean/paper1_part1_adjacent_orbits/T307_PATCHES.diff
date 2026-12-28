@@ -1,0 +1,32 @@
+--- a/Coverage/ApClock.lean
++++ b/Coverage/ApClock.lean
+@@ -1,2 +1,11 @@
+-import Coverage.ApMeet
++import Collatz.Basic.Defs
++import FirstMerge.Goal
++import InverseOpt
++import Mathlib.Algebra.Order.Archimedean.Basic
++import Mathlib.Analysis.Normed.Group.InfiniteSum
++import Mathlib.Analysis.SpecialFunctions.Pow.Real
++import Mathlib.Data.Nat.Log
++import Mathlib.RingTheory.ZMod.UnitsCyclic
++import Mathlib.Topology.Algebra.InfiniteSum.Real
++-- T307 (public copy): import block pruned; removed: Coverage.ApMeet
+ namespace Coverage.Shade
+--- a/Coverage/ApPick.lean
++++ b/Coverage/ApPick.lean
+@@ -1,2 +1,5 @@
+-import Coverage.HarmEqual
++import Coverage.EndLayer
++import Coverage.ShadeSpace
++import Coverage.ShadeUnit
++-- T307 (public copy): import block pruned; removed: Coverage.HarmEqual
+ namespace Coverage.Shade
+--- a/Coverage/HarmCount.lean
++++ b/Coverage/HarmCount.lean
+@@ -1,3 +1,4 @@
+ import Coverage.HarmPrefix
+-import Coverage.HarmMeetRoot
++import Coverage.EndSplitRoot
++-- T307 (public copy): import block pruned; removed: Coverage.HarmMeetRoot
+ namespace Coverage.Shade
