@@ -1,12 +1,22 @@
 cff-version: 1.2.0
-message: "If you use this work, please cite the Zenodo record."
-title: "Spans of positive Collatz cycles, and adjacent Collatz orbits: two preprints with Lean 4 formalizations"
+message: "Cite the original papers using the Zenodo record. For later notes, cite the title and the commit used."
+title: "Collatz Research"
+type: software
 authors:
   - family-names: Ni
     given-names: Yi
     affiliation: Carnegie Mellon University
-doi: 10.5281/zenodo.25729305
-date-released: 2026-12-28
+repository-code: "https://github.com/T0nyN1/collatz-research"
 license:
   - CC-BY-4.0
   - Apache-2.0
+preferred-citation:
+  type: report
+  title: "Spans of positive Collatz cycles, and adjacent Collatz orbits: two preprints with Lean 4 formalizations"
+  authors:
+    - family-names: Ni
+      given-names: Yi
+  publisher:
+    name: Zenodo
+  year: 2026
+  doi: 10.5281/zenodo.25729305

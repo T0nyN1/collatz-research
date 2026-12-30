@@ -1,8 +1,12 @@
-# Spans of positive Collatz cycles, and adjacent Collatz orbits
+# Collatz Research
 
-Two preprints on the Collatz (3x+1) problem, with Lean 4 sources and the programs used for the finite computations. The archived version of this repository is the Zenodo record [doi:10.5281/zenodo.25729305](https://doi.org/10.5281/zenodo.25729305).
+Partial results on the Collatz problem, with proofs, Lean 4 formalizations, and reproducible computations. The original two preprints and their supplements are archived on [Zenodo](https://doi.org/10.5281/zenodo.25729305). Later notes are dated and tracked in this repository.
 
-Throughout, T(2u) = u and T(2u+1) = 3u+2.
+We use the shortcut map $T(2u)=u$ and $T(2u+1)=3u+2$. The Collatz conjecture remains open.
+
+## Research notes
+
+- [Bounded-cost meetings along a Collatz odd prefix](notes/odd-prefix-meetings.md) reduces an arbitrary initial odd prefix to a finite search at a single explicit cut, given an excess odd-step budget. It also proves that the first possible meeting with a smaller start for 524287 occurs at reference time 21. Run `python3 -B supplement/odd_prefix/check.py` to reproduce the boundary certificate and compare inverse and forward searches.
 
 ## Papers
 
@@ -19,11 +23,12 @@ Throughout, T(2u) = u and T(2u+1) = 3u+2.
 
 | Directory | Content |
 |---|---|
-| `papers/` | the two preprints (PDF) |
+| `papers/` | the two archived preprints (PDF) |
+| `notes/` | subsequent dated proofs and research notes |
 | `lean/` | the public Lean 4 projects; see `lean/README.md` and `lean/THEOREM_LIST_paper1.md` |
 | `supplement/` | weight tables and checking programs, `convergents.py`, and the logs of the checks of the Lean projects; see `supplement/README.md` |
 
-The Lean projects use Lean v4.36.0 and Mathlib. They were compiled module by module, replayed with `leanchecker --fresh` (Lean's own kernel) and checked by the independent kernel implementation nanoda. The `lakefile.toml` files have not been tested with `lake`; each project's README gives the build commands that were used.
+The public Lean projects for the two preprints use Lean v4.36.0 and Mathlib. They were compiled module by module, replayed with `leanchecker --fresh` (Lean's own kernel) and checked by the independent kernel implementation nanoda. The `lakefile.toml` files have not been tested with `lake`; each project's README gives the build commands that were used.
 
 Some formal proofs of *Adjacent Collatz Orbits and Progression Pairs* depend on a Lean port of L. Mazur's formalization of the positive lower density of predecessors. That port is not redistributed here; `lean/THEOREM_LIST_paper1.md` lists the declarations that have no public formal proof.
 
@@ -33,10 +38,10 @@ Anthropic's Claude models and OpenAI's Codex models assisted with the proofs, he
 
 ## License
 
-- Papers (`papers/`): Creative Commons Attribution 4.0 International (CC BY 4.0), see `LICENSE-papers`.
-- Lean sources and programs: Apache License 2.0, see `LICENSE`.
-- Data files and logs in `supplement/`, and `supplement/paper1_adjacent_orbits/proposition_S1_gap.*`: CC BY 4.0.
+- Papers and notes (`papers/` and `notes/`) use Creative Commons Attribution 4.0 International (CC BY 4.0). See [LICENSE-papers](LICENSE-papers).
+- Lean sources and programs use the [Apache License 2.0](LICENSE).
+- Data files and logs in `supplement/`, and `supplement/paper1_adjacent_orbits/proposition_S1_gap.*`, use CC BY 4.0.
 
 ## Citation
 
-Yi Ni, *Spans of positive Collatz cycles, and adjacent Collatz orbits: two preprints with Lean 4 formalizations*, Zenodo, 2026. doi:10.5281/zenodo.25729305
+Cite the original papers using the [Zenodo record](https://doi.org/10.5281/zenodo.25729305). For a later note, cite its title and the repository commit you used.
