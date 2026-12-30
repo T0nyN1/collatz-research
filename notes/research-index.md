@@ -1,6 +1,6 @@
 # Collatz research notes
 
-Snapshot dated 2026-12-30 UTC. This register includes checked results that are useful in a partial investigation. Each note gives the precise scope, evidence, and closest prior work identified for its claims.
+Snapshot updated 2026-12-30 UTC. This register includes checked results that are useful in a partial investigation. Each note gives the precise scope, evidence, and closest prior work identified for its claims.
 
 | Note | What it records | Open step |
 | --- | --- | --- |
@@ -9,6 +9,8 @@ Snapshot dated 2026-12-30 UTC. This register includes checked results that are u
 | [Reductions and obstructions](reductions-and-obstructions.md) | An equivalent repetition criterion, exact least-counterexample clock restrictions, a one-site variance obstruction, and a sufficient finite counting condition | Exhaust the shorter-contact residual cases or establish the stated uniform counting condition |
 | [Finite inverse weights and peak certificates](finite-inverse-weights.md) | Least inverse weight, finite high-layer generators, finite peak witnesses, exact integer recurrence, total loss bound, and a conditional peak criterion | Prove uniform upper bounds at high turns and first crossings |
 | [Equal-block return gaps](equal-block-return-gaps.md) | Local finite difference lemma, uniform height bound for word families, explicit failed strengthening, and finite scan | Force a relevant window on a designated counterexample trajectory |
+| [Least-counterexample exclusions](least-counterexample-exclusions.md) | Further residue classes and shapes excluded for minimal contacts of a hypothetical least counterexample | Exhaust the remaining classes by one transfer rule valid at every minimal state |
+| [Proof routes and missing statements](proof-route-status.md) | Status of each route, the universal statement it still lacks, and known obstacles | Every listed statement |
 
 A proved implication may have an open hypothesis, and a proved equivalence leaves both sides open unless one is independently established. A certified family with finite parameters may prove a universal statement when the same certificate applies algebraically to every parameter, as in the affine meeting family. A finite scan is evidence only for its declared range.
 
