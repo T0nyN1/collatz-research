@@ -6,7 +6,9 @@ We use the shortcut map $T(2u)=u$ and $T(2u+1)=3u+2$. The Collatz conjecture rem
 
 ## Research notes
 
-- [Bounded-cost meetings along a Collatz odd prefix](notes/odd-prefix-meetings.md) reduces an arbitrary initial odd prefix to a finite search at a single explicit cut, given an excess odd-step budget. It also proves that the first possible meeting with a smaller start for 524287 occurs at reference time 21. Run `python3 -B supplement/odd_prefix/check.py` to reproduce the boundary certificate and compare inverse and forward searches.
+[Research notes index](notes/research-index.md). The notes record proved results, equivalent formulations, strict reductions, verified parts of open arguments, explicit obstructions, and finite computational evidence. Each note states the status of its claims and identifies relevant prior work.
+
+The exact meeting certificates can be replayed with `python3 -B supplement/odd_prefix/check.py` and `python3 -B supplement/odd_prefix/extended.py`.
 
 ## Papers
 
